@@ -1,0 +1,124 @@
+{
+  "id": "S10",
+  "titel": "Black Friday: 3 lohnen sich, 2 nicht",
+  "motor": "SHOP",
+  "hook": 25,
+  "suchbegriff": null,
+  "ort": "Fenster",
+  "min_dauer": null,
+  "material": [],
+  "produkt": null,
+  "link": "Bürstenaufsatz im Warenkorb, Fenstersauger + Hygrometer im Schaufenster",
+  "posten": "Fr. 27.11.2026, 07:30 Uhr",
+  "caption": "Werbung | Black Friday im Haushalt: 3 Teile lohnen sich, 2 nicht. Ehrlich getestet 🧽 Was soll ich als Nächstes testen?",
+  "hashtags": [
+    "#blackfriday",
+    "#tiktokshop",
+    "#putzhacks",
+    "#haushaltstipps",
+    "#cleantok"
+  ],
+  "hinweise": [
+    "Flops nur als Produktart nennen, nie als Marke. Nur mit echten Aktionspreisen werben, keine erfundenen Rabatte."
+  ],
+  "segmente": [
+    {
+      "nr": 1,
+      "zeit_plan": [
+        0,
+        3
+      ],
+      "bild": "Fünf Produkte, zwei werden vom Tisch geschoben",
+      "voiceover": "Black Friday: Diese 3 Haushaltshelfer lohnen sich – und diese 2 kannst du dir sparen.",
+      "text": "3 × JA · 2 × NEIN",
+      "originalton": 0.25,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": true
+    },
+    {
+      "nr": 2,
+      "zeit_plan": [
+        3,
+        10
+      ],
+      "bild": "Großer Fensterputzroboter an kleinem Fenster",
+      "voiceover": "Sparen kannst du dir den Fensterputzroboter für kleine Mietwohnungsfenster. Bis der ausgerichtet ist, bist du von Hand fertig.",
+      "text": "❌ Fensterputzroboter",
+      "originalton": 0.25,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 3,
+      "zeit_plan": [
+        10,
+        17
+      ],
+      "bild": "Mini-Akkubürste, Akkuanzeige blinkt",
+      "voiceover": "Und die billige Mini-Akkubürste: Bei mir war der Akku nach [eigener Testwert] Minuten leer.",
+      "text": "❌ Mini-Akkubürste",
+      "originalton": 0.25,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 4,
+      "zeit_plan": [
+        17,
+        26
+      ],
+      "bild": "Bürstenaufsatz am Akkuschrauber auf der Fuge",
+      "voiceover": "Lohnt sich, Nummer eins: der Bürstenaufsatz für den Akkuschrauber. Kostet wenig und spart bei Fugen und Duschtasse am meisten Zeit.",
+      "text": "✅ 1 · Bürstenaufsatz",
+      "originalton": 0.25,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 5,
+      "zeit_plan": [
+        26,
+        34
+      ],
+      "bild": "Fenstersauger zieht Kondenswasser",
+      "voiceover": "Nummer zwei: der Akku-Fenstersauger. Gerade jetzt im Winter, wenn die Fenster jeden Morgen nass sind.",
+      "text": "✅ 2 · Fenstersauger",
+      "originalton": 0.25,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 6,
+      "zeit_plan": [
+        34,
+        42
+      ],
+      "bild": "Hygrometer zeigt 65 %",
+      "voiceover": "Nummer drei: ein Hygrometer für ein paar Euro. Das kleinste Teil – aber es sagt dir, wann du lüften musst, bevor Schimmel entsteht.",
+      "text": "✅ 3 · Hygrometer",
+      "originalton": 0.25,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 7,
+      "zeit_plan": [
+        42,
+        48
+      ],
+      "bild": "Alle drei nebeneinander, Finger nach unten",
+      "voiceover": "Den Bürstenaufsatz findest du unten im Warenkorb, die anderen zwei in meinem Schaufenster. Schau dir die Aktionspreise an, solange sie gelten. Sauber getestet.",
+      "text": "🛒 Warenkorb + Schaufenster",
+      "originalton": 0.25,
+      "ausrichtung": "ende",
+      "tempo": 1.0,
+      "zoom": false
+    }
+  ]
+}

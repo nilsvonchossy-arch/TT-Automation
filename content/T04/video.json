@@ -1,0 +1,111 @@
+{
+  "id": "T04",
+  "titel": "Diese Reiniger niemals mischen",
+  "motor": "CRP",
+  "hook": 9,
+  "suchbegriff": "Reiniger mischen gefährlich",
+  "ort": "Tisch",
+  "min_dauer": 65.0,
+  "material": [
+    "Chlorreiniger (nur zeigen, nie mischen!)",
+    "Essig oder Kalkreiniger",
+    "Glasreiniger",
+    "Wasserstoffperoxid",
+    "Natron + Essig (einzige echte Demo)",
+    "Handschuhe"
+  ],
+  "produkt": null,
+  "link": null,
+  "posten": null,
+  "caption": "Diese Putzmittel darfst du niemals mischen ⚠️ Schick das jemandem, der gern alles zusammenkippt.",
+  "hashtags": [
+    "#putzmittel",
+    "#sicherheit",
+    "#putzhacks",
+    "#haushaltstipps",
+    "#cleantok",
+    "#reiniger"
+  ],
+  "hinweise": [
+    "Nichts davon wirklich zusammenkippen – nur Flaschen zeigen und ein X einblenden. Einzige echte Demo: Natron + Essig."
+  ],
+  "segmente": [
+    {
+      "nr": 1,
+      "zeit_plan": null,
+      "bild": "Zwei Reinigerflaschen nebeneinander, Hand stoppt davor",
+      "voiceover": "Mischst du das beim Putzen? Bitte sofort aufhören.",
+      "text": "DIESE REINIGER NIE MISCHEN",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": true
+    },
+    {
+      "nr": 2,
+      "zeit_plan": null,
+      "bild": "Chlorreiniger neben Essig und Kalkreiniger, rotes X (nichts mischen!)",
+      "voiceover": "Kombi Nummer eins: Chlorreiniger plus etwas Saures – also Essig, Zitronensäure, Kalk- oder WC-Reiniger. Dabei kann giftiges Chlorgas entstehen. Schon kleine Mengen reizen Augen und Lunge.",
+      "text": "✗ Chlor + Säure = Chlorgas",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 3,
+      "zeit_plan": null,
+      "bild": "Makro: Warnhinweis auf dem Etikett des Chlorreinigers",
+      "voiceover": "Deshalb steht auf chlorhaltigen Reinigern dieser Warnhinweis: nicht zusammen mit anderen Produkten verwenden. Lies ihn mal – er steht da aus gutem Grund.",
+      "text": "Warnhinweis lesen",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 4,
+      "zeit_plan": null,
+      "bild": "Chlorreiniger neben Glasreiniger, rotes X",
+      "voiceover": "Kombi Nummer zwei: Chlorreiniger plus Reiniger mit Ammoniak, zum Beispiel manche Glasreiniger. Auch dabei entstehen giftige Gase.",
+      "text": "✗ Chlor + Ammoniak",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 5,
+      "zeit_plan": null,
+      "bild": "Wasserstoffperoxid neben Essig, rotes X",
+      "voiceover": "Kombi Nummer drei: Wasserstoffperoxid und Essig in einer Flasche. Daraus wird Peressigsäure – und die ist ätzend.",
+      "text": "✗ Peroxid + Essig",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 6,
+      "zeit_plan": null,
+      "bild": "Natron und Essig schäumen im Glas",
+      "voiceover": "Und dann noch ein Mythos: Natron plus Essig schäumt zwar schön, aber die beiden heben sich gegenseitig auf. Übrig bleibt im Grunde Salzwasser.",
+      "text": "Natron + Essig = nur Show",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 7,
+      "zeit_plan": null,
+      "bild": "Eine einzige Flasche, Abspülen mit Wasser, Fenster auf",
+      "voiceover": "Die Regel ist ganz einfach: immer nur ein Mittel. Wenn du wechselst, erst gründlich mit Wasser nachspülen. Reiniger nie in andere Flaschen umfüllen. Fenster auf, Handschuhe an. Schick das jemandem, der gern alles zusammenkippt. Sauber getestet.",
+      "text": "Nur 1 Mittel · gut spülen",
+      "originalton": 0.35,
+      "ausrichtung": "ende",
+      "tempo": 1.0,
+      "zoom": false
+    }
+  ]
+}

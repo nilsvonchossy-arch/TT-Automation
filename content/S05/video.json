@@ -1,0 +1,131 @@
+{
+  "id": "S05",
+  "titel": "Waschmaschine stinkt",
+  "motor": "CRP",
+  "hook": 4,
+  "suchbegriff": "Waschmaschine stinkt",
+  "ort": "Wäsche",
+  "min_dauer": 65.0,
+  "material": [
+    "Türgummi mit Schmutz",
+    "Tuch + Spülmittelwasser",
+    "alte Zahnbürste",
+    "Waschmittelschublade",
+    "Klappe unten mit Flusensieb",
+    "flache Schale + Handtuch",
+    "Display 60 °C",
+    "Vollwaschmittel-Pulver"
+  ],
+  "produkt": null,
+  "link": null,
+  "posten": null,
+  "caption": "Waschmaschine stinkt? Diese 3 Stellen putzt fast niemand 🫧",
+  "hashtags": [
+    "#waschmaschinereinigen",
+    "#waschmaschinestinkt",
+    "#putzhacks",
+    "#haushaltstipps",
+    "#cleantok"
+  ],
+  "hinweise": [],
+  "segmente": [
+    {
+      "nr": 1,
+      "zeit_plan": [
+        0,
+        3
+      ],
+      "bild": "Finger zieht den Türgummi zurück",
+      "voiceover": "Deine Waschmaschine stinkt? Hier sitzt das Problem.",
+      "text": "WASCHMASCHINE STINKT?",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": true
+    },
+    {
+      "nr": 2,
+      "zeit_plan": [
+        3,
+        12
+      ],
+      "bild": "Schmutz und Haare in der Falte",
+      "voiceover": "Der Geruch kommt fast nie aus der Trommel, sondern aus drei Stellen, die kaum jemand putzt. Stelle eins: die Gummimanschette an der Tür.",
+      "text": "Stelle 1: Türgummi",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 3,
+      "zeit_plan": [
+        12,
+        23
+      ],
+      "bild": "Tuch und Zahnbürste in der Falte",
+      "voiceover": "Zieh die Falte zurück und wisch sie mit einem Tuch und etwas Spülmittelwasser aus. Für hartnäckige Stellen: eine alte Zahnbürste. Danach trocken reiben.",
+      "text": "Spülmittelwasser + Zahnbürste",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 4,
+      "zeit_plan": [
+        23,
+        37
+      ],
+      "bild": "Schublade raus, Belag, unter Wasser ausbürsten",
+      "voiceover": "Stelle zwei: die Waschmittelschublade. Die lässt sich bei fast allen Maschinen komplett herausziehen, meist mit einem kleinen Hebel in der Mitte. Unter heißem Wasser ausbürsten, und den Schacht dahinter nicht vergessen.",
+      "text": "Stelle 2: Schublade + Schacht",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 5,
+      "zeit_plan": [
+        37,
+        52
+      ],
+      "bild": "Klappe unten, Schale + Handtuch, Sieb langsam aufdrehen",
+      "voiceover": "Stelle drei: das Flusensieb, meistens unten vorne hinter einer Klappe. Leg vorher ein Handtuch und eine flache Schale drunter, da kommt Wasser raus. Langsam aufdrehen, Flusen, Münzen und Haargummis raus, ausspülen, wieder fest zudrehen.",
+      "text": "Stelle 3: Flusensieb · Handtuch drunter!",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 6,
+      "zeit_plan": [
+        52,
+        63
+      ],
+      "bild": "Display 60 °C, Pulver in die Schublade",
+      "voiceover": "Zum Schluss ein Leerwaschgang bei mindestens 60 Grad mit Vollwaschmittel-Pulver. Das enthält Bleiche und löst den Belag in den Schläuchen.",
+      "text": "Leerwaschgang 60 °C + Pulver",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 7,
+      "zeit_plan": [
+        63,
+        78
+      ],
+      "bild": "Tür und Schublade einen Spalt offen",
+      "voiceover": "Damit es so bleibt: Nach dem Waschen Tür und Schublade einen Spalt offen lassen und nicht nur bei 30 Grad waschen. Folg mir, als Nächstes kommt der Geschirrspüler. Sauber getestet.",
+      "text": "Tür offen lassen · Nächstes: Geschirrspüler",
+      "originalton": 0.35,
+      "ausrichtung": "ende",
+      "tempo": 1.0,
+      "zoom": false
+    }
+  ]
+}

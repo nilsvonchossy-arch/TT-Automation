@@ -1,0 +1,113 @@
+{
+  "id": "T02",
+  "titel": "Spülschwamm: das schmutzigste Teil der Küche",
+  "motor": "CRP",
+  "hook": 12,
+  "suchbegriff": "Spülschwamm Bakterien",
+  "ort": "Küche",
+  "min_dauer": 65.0,
+  "material": [
+    "gebrauchter Spülschwamm",
+    "neuer Schwamm",
+    "Spülbürste",
+    "Spültücher",
+    "Schwammhalter",
+    "Mikrowelle (nur als Bild, nicht einschalten)",
+    "Kalender"
+  ],
+  "produkt": null,
+  "link": null,
+  "posten": null,
+  "caption": "Wie oft tauschst du deinen Spülschwamm? 🧽 Die Antwort überrascht die meisten.",
+  "hashtags": [
+    "#spülschwamm",
+    "#küchenhygiene",
+    "#putzhacks",
+    "#haushaltstipps",
+    "#cleantok",
+    "#küche"
+  ],
+  "hinweise": [
+    "Schwamm nie trocken in die Mikrowelle legen – Brandgefahr. Für das Bild Mikrowelle aus lassen.",
+    "Quelle der Zahl: Hochschule Furtwangen, Cardinale et al., Scientific Reports 2017."
+  ],
+  "segmente": [
+    {
+      "nr": 1,
+      "zeit_plan": null,
+      "bild": "Nasser Spülschwamm wird in Zeitlupe hochgehoben",
+      "voiceover": "Das schmutzigste Teil deiner Küche ist nicht die Spüle – es ist dein Spülschwamm.",
+      "text": "DAS SCHMUTZIGSTE TEIL DER KÜCHE",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": true
+    },
+    {
+      "nr": 2,
+      "zeit_plan": null,
+      "bild": "Makro: Poren des Schwamms mit Krümeln",
+      "voiceover": "Forscher der Hochschule Furtwangen haben in gebrauchten Küchenschwämmen bis zu 54 Milliarden Bakterien pro Kubikzentimeter gefunden. Warm, feucht, voller Essensreste – perfekt für Keime.",
+      "text": "Bis zu 54 Mrd. Bakterien pro cm³",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 3,
+      "zeit_plan": null,
+      "bild": "Schwamm vor der Mikrowelle, rotes X",
+      "voiceover": "Und der Klassiker, den Schwamm in die Mikrowelle zu legen? Hilft nur kurz. In der Studie waren regelmäßig gereinigte Schwämme nicht keimärmer. Und trocken in der Mikrowelle kann er sogar brennen.",
+      "text": "Mikrowelle? Hilft nur kurz",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 4,
+      "zeit_plan": null,
+      "bild": "Kalender, alter Schwamm wird gegen einen neuen getauscht",
+      "voiceover": "Die Empfehlung der Forscher: Schwämme etwa einmal pro Woche austauschen. Klingt viel, kostet aber nur ein paar Cent.",
+      "text": "1× pro Woche tauschen",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 5,
+      "zeit_plan": null,
+      "bild": "Schwamm auswringen und aufrecht in einen Halter stellen",
+      "voiceover": "Bis dahin gilt: nach jedem Spülen gut auswringen und aufrecht trocknen lassen, nicht nass in der Spüle liegen lassen. Trocken vermehren sich Bakterien deutlich langsamer.",
+      "text": "Auswringen · aufrecht trocknen",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 6,
+      "zeit_plan": null,
+      "bild": "Spülbürste im Halter, Spültücher in die Waschmaschine, Display 60 °C",
+      "voiceover": "Noch besser: eine Spülbürste – die trocknet schneller. Und Spültücher regelmäßig bei 60 Grad waschen.",
+      "text": "Bürste · Tücher bei 60 °C",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 7,
+      "zeit_plan": null,
+      "bild": "Neuer Schwamm nur am Geschirr, daneben ein Lappen für die Arbeitsfläche",
+      "voiceover": "Und nimm den Schwamm nur für Geschirr, nie für Arbeitsflächen oder Fleischbretter, sonst verteilst du die Keime überall. Wie oft tauschst du deinen? Schreib es in die Kommentare. Sauber getestet.",
+      "text": "Nur fürs Geschirr!",
+      "originalton": 0.35,
+      "ausrichtung": "ende",
+      "tempo": 1.0,
+      "zoom": false
+    }
+  ]
+}

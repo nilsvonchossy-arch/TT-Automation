@@ -1,0 +1,124 @@
+{
+  "id": "T06",
+  "titel": "Graue Fugen wieder hell – ohne Säure",
+  "motor": "CRP",
+  "hook": 16,
+  "suchbegriff": "Fugen reinigen",
+  "ort": "Bad",
+  "min_dauer": 65.0,
+  "material": [
+    "Natron",
+    "Schüssel",
+    "Zahnbürste oder Fugenbürste",
+    "Akkuschrauber-Bürste (optional)",
+    "weißer Fugenstift (optional)",
+    "Fugenimprägnierung (optional)",
+    "Mikrofasertuch"
+  ],
+  "produkt": null,
+  "link": null,
+  "posten": null,
+  "caption": "Graue Fugen reinigen – ohne Säure 🧼 Natron, Bürste, imprägnieren. Vorher/Nachher am Ende!",
+  "hashtags": [
+    "#fugenreinigen",
+    "#fliesen",
+    "#putzhacks",
+    "#badputzen",
+    "#haushaltstipps",
+    "#cleantok"
+  ],
+  "hinweise": [
+    "„Jahrelang“ nur sagen, wenn es stimmt.",
+    "Säure greift zementhaltige Fugen an – nur Natron oder säurefreien Fugenreiniger verwenden."
+  ],
+  "segmente": [
+    {
+      "nr": 1,
+      "zeit_plan": null,
+      "bild": "Split-Screen: links dreckige Fuge, rechts verpixelt",
+      "voiceover": "Diese Fuge war jahrelang nicht sauber. Schau bis zum Ende.",
+      "text": "FUGEN WIEDER HELL – OHNE SÄURE",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": true
+    },
+    {
+      "nr": 2,
+      "zeit_plan": null,
+      "bild": "Makro: graue, dunkle Fugen",
+      "voiceover": "Fugen sind rau und offenporig. Deshalb setzen sich Seifenreste und Schmutz richtig fest, und sie werden mit der Zeit grau.",
+      "text": "Fugen sind offenporig",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 3,
+      "zeit_plan": null,
+      "bild": "Natron-Paste anrühren und mit der Zahnbürste auftragen",
+      "voiceover": "Handschuhe an, und erst mal sanft: Natron mit etwas Wasser zu einer Paste verrühren, auf die Fugen streichen und zehn Minuten einwirken lassen. Säure lieber weglassen – die greift zementhaltige Fugen auf Dauer an.",
+      "text": "Natron-Paste · keine Säure",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 4,
+      "zeit_plan": null,
+      "bild": "Bürste schrubbt quer zur Fuge, Schmutz löst sich",
+      "voiceover": "Dann mit einer harten Bürste quer zur Fuge schrubben. Mit einem Bürstenaufsatz für den Akkuschrauber geht es deutlich schneller – den zeige ich dir in einem eigenen Video.",
+      "text": "Quer zur Fuge bürsten",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 5,
+      "zeit_plan": null,
+      "bild": "Mit klarem Wasser nachwischen, Fuge wird heller",
+      "voiceover": "Mit klarem Wasser gründlich nachwischen und alles gut trocknen lassen. Erst trocken siehst du, wie hell die Fuge wirklich geworden ist.",
+      "text": "Nachwischen · trocknen lassen",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 6,
+      "zeit_plan": null,
+      "bild": "Weißer Fugenstift wird entlanggezogen",
+      "voiceover": "Bleibt sie fleckig, hilft ein weißer Fugenstift. Einfach entlangziehen und überschüssige Farbe sofort von den Fliesen wischen.",
+      "text": "Bonus: Fugenstift",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 7,
+      "zeit_plan": null,
+      "bild": "Imprägnierung auftragen, Wassertropfen perlen ab",
+      "voiceover": "Und damit es so bleibt: Fugen imprägnieren. Dann perlt Wasser ab, statt einzuziehen, und der Schmutz bleibt oben.",
+      "text": "Imprägnieren = bleibt sauber",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 8,
+      "zeit_plan": null,
+      "bild": "Nachher: Split-Screen Vorher/Nachher, Handschuh-Daumen",
+      "voiceover": "Vorher, nachher. Folg mir für mehr ehrliche Vorher-Nachher-Tests. Sauber getestet.",
+      "text": "Vorher → Nachher",
+      "originalton": 0.35,
+      "ausrichtung": "ende",
+      "tempo": 1.0,
+      "zoom": false
+    }
+  ]
+}

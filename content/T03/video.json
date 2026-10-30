@@ -1,0 +1,122 @@
+{
+  "id": "T03",
+  "titel": "Bad-Reset: die richtige Reihenfolge",
+  "motor": "CRP",
+  "hook": 17,
+  "suchbegriff": "Bad putzen Reihenfolge",
+  "ort": "Bad",
+  "min_dauer": 65.0,
+  "material": [
+    "Badreiniger",
+    "Mikrofasertücher (rot nur fürs WC)",
+    "Abzieher",
+    "Staubsauger",
+    "Wischmopp",
+    "Korb für Flaschen"
+  ],
+  "produkt": null,
+  "link": null,
+  "posten": null,
+  "caption": "Bad putzen in der richtigen Reihenfolge 🛁 6 Schritte – speichern für den nächsten Putztag!",
+  "hashtags": [
+    "#badputzen",
+    "#putzroutine",
+    "#cleanwithme",
+    "#putzhacks",
+    "#haushaltstipps",
+    "#cleantok"
+  ],
+  "hinweise": [
+    "Zeitraffer erlaubt: für lange Wisch-Clips in video.json „tempo“: 2 bis 4 setzen."
+  ],
+  "segmente": [
+    {
+      "nr": 1,
+      "zeit_plan": null,
+      "bild": "Schneller Schwenk durch das Bad (Vorher)",
+      "voiceover": "Wir resetten dieses Bad – komplett, in der richtigen Reihenfolge. Schau bis zum Ende.",
+      "text": "BAD-RESET: DIE RICHTIGE REIHENFOLGE",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": true
+    },
+    {
+      "nr": 2,
+      "zeit_plan": null,
+      "bild": "Alles wird ausgeräumt, Fenster geht auf",
+      "voiceover": "Schritt eins: alles raus, was rumsteht – Flaschen, Matten, Handtücher. Fenster auf, Handschuhe an.",
+      "text": "1 · Alles raus",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 3,
+      "zeit_plan": null,
+      "bild": "Reiniger auf Dusche, Waschbecken und Toilette sprühen",
+      "voiceover": "Schritt zwei: Reiniger überall aufsprühen, wo es dreckig ist – Dusche, Waschbecken, Toilette – und erst mal wirken lassen. Die Einwirkzeit macht die Arbeit, nicht deine Arme.",
+      "text": "2 · Sprühen & wirken lassen",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 4,
+      "zeit_plan": null,
+      "bild": "Spiegel, Ablagen, Waschbecken, Armatur – von oben nach unten",
+      "voiceover": "Schritt drei: von oben nach unten. Spiegel, Ablagen, Waschbecken, Armaturen. So fällt nichts mehr auf Flächen, die schon sauber sind.",
+      "text": "3 · Oben → unten",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 5,
+      "zeit_plan": null,
+      "bild": "Dusche abspülen und sofort abziehen",
+      "voiceover": "Schritt vier: Dusche abspülen und sofort abziehen. Wenn kein Wasser eintrocknet, bleibt auch kein Kalk.",
+      "text": "4 · Dusche abziehen",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 6,
+      "zeit_plan": null,
+      "bild": "Rotes Tuch nur für die Toilette",
+      "voiceover": "Schritt fünf: die Toilette als Letztes – mit einem eigenen Tuch. Profi-Trick: ein Farbsystem. Rot nur fürs WC, dann landet nie ein Toilettentuch am Waschbecken.",
+      "text": "5 · Rot nur fürs WC",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 7,
+      "zeit_plan": null,
+      "bild": "Boden saugen, dann rückwärts Richtung Tür wischen",
+      "voiceover": "Schritt sechs: der Boden. Erst saugen, dann feucht wischen – und zwar rückwärts Richtung Tür, damit du nicht durchs Nasse läufst.",
+      "text": "6 · Rückwärts zur Tür",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 8,
+      "zeit_plan": null,
+      "bild": "Nachher: Split-Screen Vorher/Nachher, Handschuh-Daumen",
+      "voiceover": "Zurück kommt nur, was du wirklich benutzt. Speicher dir die Reihenfolge für deinen nächsten Putztag. Sauber getestet.",
+      "text": "Speichern für den Putztag 📌",
+      "originalton": 0.35,
+      "ausrichtung": "ende",
+      "tempo": 1.0,
+      "zoom": false
+    }
+  ]
+}

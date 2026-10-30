@@ -1,0 +1,123 @@
+{
+  "id": "T01",
+  "titel": "Kalk auf der Duschwand (Teil 2)",
+  "motor": "CRP",
+  "hook": 18,
+  "suchbegriff": "Kalk Duschwand entfernen",
+  "ort": "Bad",
+  "min_dauer": 65.0,
+  "material": [
+    "Sprühflasche",
+    "Zitronensäure",
+    "Spülmittel",
+    "Schwamm (weiche Seite)",
+    "Abzieher",
+    "Mikrofasertuch",
+    "Timer"
+  ],
+  "produkt": null,
+  "link": null,
+  "posten": null,
+  "caption": "Kalk auf der Duschwand entfernen – Teil 2 🚿 Zitronensäure, 10 Minuten, abziehen. Speichern!",
+  "hashtags": [
+    "#kalkentfernen",
+    "#duschwand",
+    "#putzhacks",
+    "#badputzen",
+    "#haushaltstipps",
+    "#cleantok"
+  ],
+  "hinweise": [
+    "Nicht auf Naturstein; Säure nicht lange auf zementhaltigen Fugen stehen lassen."
+  ],
+  "segmente": [
+    {
+      "nr": 1,
+      "zeit_plan": null,
+      "bild": "Abzieher zieht in einem Zug über die verkalkte Glaswand",
+      "voiceover": "Warte auf das Nachher … drei, zwei, eins. Das ist Teil zwei: Kalk auf der Duschwand.",
+      "text": "KALK AUF DER DUSCHWAND – TEIL 2",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": true
+    },
+    {
+      "nr": 2,
+      "zeit_plan": null,
+      "bild": "Glaswand mit weißen Flecken im Gegenlicht",
+      "voiceover": "Diese weißen Flecken sind Kalk aus dem Wasser, das auf dem Glas eintrocknet. Je härter dein Wasser, desto schneller sind sie wieder da.",
+      "text": "Weiße Flecken = Kalk",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 3,
+      "zeit_plan": null,
+      "bild": "Sprühflasche wird befüllt: Pulver, kaltes Wasser, ein Spritzer Spülmittel",
+      "voiceover": "Du brauchst wieder Zitronensäure: zwei Esslöffel auf einen halben Liter kaltes Wasser, in eine Sprühflasche. Ein Spritzer Spülmittel dazu – dann verteilt sich die Lösung besser auf dem Glas.",
+      "text": "2 EL + 500 ml kalt + Spülmittel",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 4,
+      "zeit_plan": null,
+      "bild": "Großflächig sprühen, Timer auf 10 Minuten",
+      "voiceover": "Großzügig aufsprühen und zehn Minuten wirken lassen. Wichtig: nur aufs Glas – Säure greift auf Dauer zementhaltige Fugen und Naturstein an.",
+      "text": "10 Min. · nur aufs Glas",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 5,
+      "zeit_plan": null,
+      "bild": "Schwamm mit der weichen Seite kreisend, dann mit der Brause abspülen",
+      "voiceover": "Dann mit der weichen Seite eines Schwamms in kleinen Kreisen drüber und gründlich mit warmem Wasser abspülen. Hartnäckige Stellen einfach ein zweites Mal einsprühen.",
+      "text": "Weiche Seite · gut abspülen",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 6,
+      "zeit_plan": null,
+      "bild": "Abzieher Bahn für Bahn von oben nach unten, Kanten mit Mikrofasertuch",
+      "voiceover": "Jetzt der wichtigste Schritt: abziehen. Von oben nach unten, Bahn für Bahn, und die Kanten mit einem Mikrofasertuch trocken wischen.",
+      "text": "Abziehen + trocken wischen",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 7,
+      "zeit_plan": null,
+      "bild": "Nach dem Duschen: Abzieher in 20 Sekunden, Uhr im Bild",
+      "voiceover": "Und damit du das nie wieder machen musst: nach jedem Duschen 20 Sekunden abziehen. Kein Wasser, das eintrocknet – kein Kalk.",
+      "text": "20 Sek. nach jedem Duschen",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 8,
+      "zeit_plan": null,
+      "bild": "Nachher: glänzende Glaswand im Gegenlicht, Handschuh-Daumen hoch",
+      "voiceover": "Handschuhe an, lüften, und niemals mit chlorhaltigen Reinigern mischen. Folg mir – Teil drei kommt: die Fugen. Sauber getestet.",
+      "text": "Teil 3: Fugen → Folgen",
+      "originalton": 0.35,
+      "ausrichtung": "ende",
+      "tempo": 1.0,
+      "zoom": false
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "id": "T07",
+  "titel": "Gelbe Kopfkissen wieder weiß",
+  "motor": "CRP",
+  "hook": 5,
+  "suchbegriff": "Kopfkissen waschen",
+  "ort": "Wäsche",
+  "min_dauer": 65.0,
+  "material": [
+    "gelbes Kopfkissen",
+    "Badewanne oder große Wanne",
+    "Vollwaschmittel-Pulver",
+    "Sauerstoff-Fleckensalz",
+    "Waschmaschine",
+    "Trockner + 2 Tennisbälle",
+    "Kissenschutzbezug"
+  ],
+  "produkt": null,
+  "link": null,
+  "posten": null,
+  "caption": "Gelbe Kopfkissen waschen und wieder weiß bekommen 🛏️ Erst das Etikett checken!",
+  "hashtags": [
+    "#kopfkissen",
+    "#wäsche",
+    "#waschtipps",
+    "#putzhacks",
+    "#haushaltstipps",
+    "#cleantok"
+  ],
+  "hinweise": [
+    "Keine Chlorbleiche, vor allem nicht bei Daunen.",
+    "Kissen nur nach Pflegeetikett waschen."
+  ],
+  "segmente": [
+    {
+      "nr": 1,
+      "zeit_plan": null,
+      "bild": "Gelbes und weißes Kissen nebeneinander",
+      "voiceover": "So werden gelbe Kopfkissen wieder weiß.",
+      "text": "GELBE KISSEN WIEDER WEISS",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": true
+    },
+    {
+      "nr": 2,
+      "zeit_plan": null,
+      "bild": "Gelbe Flecken in Nahaufnahme",
+      "voiceover": "Das Gelbe ist kein Dreck von außen, sondern Schweiß, Hautfett und Speichel, die sich über Monate ins Kissen ziehen.",
+      "text": "Schweiß · Hautfett",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 3,
+      "zeit_plan": null,
+      "bild": "Makro: Pflegeetikett",
+      "voiceover": "Bevor du loslegst: Pflegeetikett checken. Viele Kissen dürfen bei 60 Grad in die Maschine, Daunenkissen brauchen oft ein Spezialwaschmittel.",
+      "text": "Erst Etikett checken",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 4,
+      "zeit_plan": null,
+      "bild": "Wanne mit warmem Wasser, Pulver und Fleckensalz einrühren, Kissen untertauchen",
+      "voiceover": "Der Trick ist das Einweichen: Wanne mit warmem Wasser – so warm, wie das Etikett erlaubt –, dazu Vollwaschmittel-Pulver und ein Löffel Sauerstoff-Fleckensalz. Kissen rein, untertauchen, zwei Stunden ziehen lassen.",
+      "text": "Einweichen: Pulver + Fleckensalz",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 5,
+      "zeit_plan": null,
+      "bild": "Verfärbtes Einweichwasser, Kissen wird ausgedrückt",
+      "voiceover": "Schau dir die Farbe des Wassers an – das war alles in deinem Kissen. Danach gut ausdrücken, nicht auswringen.",
+      "text": "Ausdrücken, nicht wringen",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 6,
+      "zeit_plan": null,
+      "bild": "Waschmaschine nach Etikett, zusätzlicher Spülgang im Display",
+      "voiceover": "Dann in die Maschine, nach Etikett, am besten mit einem zusätzlichen Spülgang, damit kein Waschmittel im Füllmaterial bleibt.",
+      "text": "+ Extra-Spülgang",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 7,
+      "zeit_plan": null,
+      "bild": "Kissen mit zwei Tennisbällen in den Trockner",
+      "voiceover": "Ganz wichtig: komplett trocknen. Im Trockner mit zwei Tennisbällen, damit nichts verklumpt. Bleibt innen Feuchtigkeit, fängt es an zu riechen.",
+      "text": "Komplett trocknen",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 8,
+      "zeit_plan": null,
+      "bild": "Nachher: weißes Kissen, Kissenschutzbezug wird übergezogen",
+      "voiceover": "Damit es weiß bleibt: einen Kissenschutzbezug drunter und das Kissen zwei- bis viermal im Jahr waschen. Sauber getestet.",
+      "text": "Schutzbezug + 2–4× im Jahr",
+      "originalton": 0.35,
+      "ausrichtung": "ende",
+      "tempo": 1.0,
+      "zoom": false
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+# Mediendateien gehören nicht ins Repo
+content/*/rohmaterial/
+content/*/audio/
+content/*/export/
+tools/ttvideo/stimmen/
+
+__pycache__/
+*.pyc
+.DS_Store

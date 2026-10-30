@@ -1,0 +1,148 @@
+{
+  "id": "S03",
+  "titel": "Backofen reinigen mit Hausmittel",
+  "motor": "CRP",
+  "hook": 2,
+  "suchbegriff": "Backofen reinigen Hausmittel",
+  "ort": "Küche",
+  "min_dauer": 65.0,
+  "material": [
+    "verkrusteter Ofen",
+    "Natron",
+    "Schüssel",
+    "Pinsel oder Handschuh",
+    "Kunststoffschaber",
+    "Sprühflasche mit Essigwasser",
+    "Ceranfeldschaber",
+    "Nachher mit Ofenlicht"
+  ],
+  "produkt": null,
+  "link": null,
+  "posten": null,
+  "caption": "Backofen reinigen mit Natron – über Nacht einwirken, morgens wegwischen 🍕 Speichern!",
+  "hashtags": [
+    "#backofenreinigen",
+    "#hausmittel",
+    "#putzhacks",
+    "#natron",
+    "#haushaltstipps",
+    "#cleantok"
+  ],
+  "hinweise": [
+    "Kommentare wie „Welcher Schaber ist das?\" mit dem Shop-Video P9 (Ceranfeldschaber) beantworten."
+  ],
+  "segmente": [
+    {
+      "nr": 1,
+      "zeit_plan": [
+        0,
+        3
+      ],
+      "bild": "Verkrustete Backofenscheibe",
+      "voiceover": "Dein Backofen sieht so aus? Gib mir 60 Sekunden.",
+      "text": "BACKOFEN OHNE SCHRUBBEN",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": true
+    },
+    {
+      "nr": 2,
+      "zeit_plan": [
+        3,
+        10
+      ],
+      "bild": "Schwenk durch den Ofen, eingebranntes Fett",
+      "voiceover": "Eingebranntes Fett bekommst du mit Schrubben kaum ab – aber mit Zeit. Und mit einem Hausmittel für unter zwei Euro: Natron.",
+      "text": "Hausmittel unter 2 €",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 3,
+      "zeit_plan": [
+        10,
+        20
+      ],
+      "bild": "Natron + Wasser in der Schüssel zur Paste rühren",
+      "voiceover": "Eine halbe Tasse Natron mit ein paar Löffeln Wasser verrühren, bis eine Paste wie Zahnpasta entsteht.",
+      "text": "Natron + Wasser = Paste",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 4,
+      "zeit_plan": [
+        20,
+        32
+      ],
+      "bild": "Paste auftragen, Heizstäbe aussparen",
+      "voiceover": "Die Paste trägst du überall dort auf, wo es braun ist – aber nicht auf die Heizstäbe und nicht in den Lüfter. Dann Ofentür zu und über Nacht einwirken lassen.",
+      "text": "Nicht auf Heizstäbe! · über Nacht",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 5,
+      "zeit_plan": [
+        32,
+        44
+      ],
+      "bild": "Am Morgen: Paste ist braun, Schaber schiebt sie weg",
+      "voiceover": "Am nächsten Morgen ist die Paste braun – das ist das gelöste Fett. Mit einem Kunststoffschaber oder einem feuchten Schwamm kommt jetzt fast alles von allein runter.",
+      "text": "Braun = gelöstes Fett",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 6,
+      "zeit_plan": [
+        44,
+        54
+      ],
+      "bild": "Essigwasser sprühen, es schäumt kurz",
+      "voiceover": "Für die letzten Reste etwas Essigwasser aufsprühen. Es schäumt kurz auf, löst die Natronreste, und du wischst einfach nach.",
+      "text": "Essigwasser für die Reste",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 7,
+      "zeit_plan": [
+        54,
+        66
+      ],
+      "bild": "Ceranfeldschaber flach an der Glasscheibe",
+      "voiceover": "Die Glasscheibe machst du mit einem Ceranfeldschaber – ganz flach ansetzen, dann gibt es keine Kratzer. Bei vielen Öfen kannst du die innere Scheibe sogar ausbauen, das steht in der Anleitung.",
+      "text": "Schaber flach ansetzen",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 8,
+      "zeit_plan": [
+        66,
+        78
+      ],
+      "bild": "Nachher: blanker Ofen, Licht an",
+      "voiceover": "Ergebnis: ohne scharfe Chemie und ohne Schrubben. Sag mir in den Kommentaren, was ich als Nächstes putzen soll. Sauber getestet.",
+      "text": "Was putze ich als Nächstes? 👇",
+      "originalton": 0.35,
+      "ausrichtung": "ende",
+      "tempo": 1.0,
+      "zoom": false
+    }
+  ]
+}

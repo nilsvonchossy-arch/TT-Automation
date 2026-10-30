@@ -1,0 +1,21 @@
+{
+  "id": "F01",
+  "titel": "Akku-Fenstersauger gegen Kondenswasser",
+  "produkt": "Akku-Fenstersauger (A02)",
+  "caption": "Werbung | Kondenswasser am Fenster? Mein ehrlicher Test mit dem Akku-Fenstersauger 🪟",
+  "hashtags": ["#tiktokshop", "#kondenswasser", "#fensterputzen", "#haushaltstipps", "#winter"],
+  "folien": [
+    {"foto": "01.jpg", "text": "KONDENSWASSER AM FENSTER?", "unten": "Wisch nach rechts →",
+     "beschreibung": "Nasses Fenster am Morgen, Tropfen in Nahaufnahme"},
+    {"foto": "02.jpg", "text": "So sah mein Fenster jeden Morgen aus", "unten": "Handtuch nass, Dichtung wird schwarz",
+     "beschreibung": "Nasses Handtuch auf der Fensterbank, dunkle Ecke in der Dichtung"},
+    {"foto": "03.jpg", "text": "Der Test: Akku-Fenstersauger", "unten": "Das Wasser landet im Tank",
+     "beschreibung": "Fenstersauger mitten in der Bewegung, Tank sichtbar"},
+    {"foto": "04.jpg", "text": "3 Fenster = so viel Wasser", "unten": "[eigener Messwert] ml in 2 Minuten",
+     "beschreibung": "Tank mit Wasser vor dem Messbecher"},
+    {"foto": "05.jpg", "text": "Ehrlich: Lüften musst du trotzdem", "unten": "Aber das Wasser ist in Sekunden weg",
+     "beschreibung": "Fenster weit offen, Morgenlicht"},
+    {"foto": "06.jpg", "text": "Link im Warenkorb 🛒", "unten": "Sauber getestet.",
+     "beschreibung": "Gerät auf der Fensterbank, Handschuh-Daumen hoch"}
+  ]
+}
