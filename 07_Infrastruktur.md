@@ -81,8 +81,19 @@ huggingface.co
 *.hf.co
 ```
 
-**Schritt 4 – Setup-Skript:** im selben Dialog unter **Setup script** den Inhalt von `tools/cloud-setup.sh`
-einfügen. Es läuft einmal und wird für neue Sessions zwischengespeichert.
+**Schritt 4 – Setup-Skript:** im selben Dialog unter **Setup script** den **Inhalt** von `tools/cloud-setup.sh`
+einfügen – nicht den Dateipfad. Wichtig: Endet ein Setup-Skript mit Fehler, startet keine neue Session mehr,
+auch nicht in anderen Projekten derselben Umgebung. Deshalb endet jede Zeile mit `|| true`:
+
+```bash
+pip install --break-system-packages --quiet piper-tts || true
+mkdir -p /opt/tt-stimmen || true
+python3 -m piper.download_voices --download-dir /opt/tt-stimmen de_DE-thorsten-high || true
+exit 0
+```
+
+Es läuft einmal und wird für neue Sessions zwischengespeichert. Optional sauberer: eine eigene Umgebung
+„TT-Automation“ anlegen, damit Netzwerk-Freigaben und Setup-Skript deine anderen Projekte nicht berühren.
 
 **Schritt 8 – Erlaubnisliste** (`.claude/settings.json`), damit Routinebefehle ohne Rückfrage laufen –
 bewusst ohne `git push` und ohne Schreib- oder Löschrechte in Dropbox:
