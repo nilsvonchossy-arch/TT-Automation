@@ -65,8 +65,8 @@ wurden – direkt aus der Claude-App speichern.
 | 5 | Handy-Kamera auf 1080p / 30 fps (statt 4K) – spart Speicher, mehr braucht die Pipeline nicht | du | ⬜ |
 | 6 | Dropbox-App: Kamera-Upload aus, Clips manuell in den Ordner der Video-ID laden | du | ⬜ |
 | 7 | TikTok-Konto(s) anlegen: persönliches Konto, kein Business-Konto, 2-Faktor-Anmeldung an | du | ⬜ |
-| 8 | Optional: `.claude/settings.json` mit Erlaubnisliste (weniger Rückfragen) | Claude, nach deinem Ja | ⬜ |
-| 9 | Optional: geplante Aufgaben (Abschnitt 8) | Claude, nach deinem Ja | ⬜ |
+| 8 | `.claude/settings.json` mit Erlaubnisliste (weniger Rückfragen) | Claude | ✅ |
+| 9 | Geplante Aufgaben (Abschnitt 8) | – | vorerst nicht gewünscht |
 | 10 | Erste Session nach den Freigaben: **„/tt-setup“** – ich prüfe alles | du + Claude | ⬜ |
 
 **Schritt 3 – Netzwerk:** Pfeil neben dem Session-Titel → **Edit cloud environment** → **Network access:
@@ -206,9 +206,9 @@ Shop-Konto freigeschaltet ist (Herkunft der Käufer in der Shop-Statistik, Suppo
 
 ## 7. Git-Regeln
 
-- Claude arbeitet auf einem Branch `claude/…` und pusht dorthin. Du übernimmst Änderungen per Pull Request
-  nach `master` (wie bei #1) – oder du erlaubst, dass Claude Routine-Änderungen (Skripte, Pläne, Berichte)
-  direkt nach `master` übernimmt. Dann steht das als Regel in `CLAUDE.md`.
+- Claude committet Routine-Änderungen (Skripte, Pläne, Berichte, Daten, Skills, Doku) direkt auf `master`
+  und pusht sie (von dir am 30.10.2026 erlaubt, Regel steht in `CLAUDE.md`). Größere Umbauten an den
+  Werkzeugen kündigt Claude vorher kurz an.
 - Videos, Clips und Aufnahmen kommen nie ins Repo, nur Text (Skripte, Pläne, Posting-Pakete, Daten).
 
 ---

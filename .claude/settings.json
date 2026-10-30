@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 tools/ttvideo/tt.py *)",
+      "Bash(python3 tools/ttvideo/selbsttest.py *)",
+      "Bash(python3 tools/produkte.py *)",
+      "Bash(python3 tools/analyse.py *)",
+      "Bash(ffmpeg *)",
+      "Bash(ffprobe *)",
+      "Bash(git status *)",
+      "Bash(git diff *)",
+      "Bash(git log *)",
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "mcp__Dropbox__list_folder",
+      "mcp__Dropbox__download_link",
+      "mcp__Dropbox__get_file_metadata"
+    ]
+  }
+}

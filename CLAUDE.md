@@ -18,7 +18,10 @@ Alles auf Deutsch – Dateien und Antworten. Infrastruktur und Befehle: `07_Infr
 | DE | offen – braucht einen Inhaber mit Wohnsitz in Deutschland | CRP + TikTok Shop DE | `CRP`, `SHOP` |
 | AT | offen – Inhaber mit Wohnsitz in Österreich | TikTok Shop AT (CRP laut Recherche nicht verfügbar) | `REICHWEITE`, `SHOP` |
 
-- Solange Inhaber und Wohnsitz nicht bestätigt sind: nichts annehmen, beim Nutzer nachfragen.
+- Nutzer (Stand 30.10.2026): Adressen in DE und AT, lebt überwiegend in AT. Vorschlag: Hauptkonto DE (größerer
+  Markt + CRP), sofern TikTok die Anmeldung mit den wahrheitsgemäßen Angaben zulässt; AT-Konto ab Woche 3 mit
+  Varianten der DE-Gewinner. Steuerberatung (DE/AT) vor der ersten Auszahlung. Entscheidung des Nutzers abwarten.
+- Nie zu falschen Angaben, VPN oder Umgehung von Länder-Prüfungen raten.
 - Varianten fürs zweite Konto: `<ID>-AT` bzw. `<ID>-DE` mit neuem Hook und eigener Aufnahme; Clips über
   `"rohmaterial_von": "<ID>"`. Nie dasselbe Video 1:1 auf beiden Konten.
 - Felder: `video.json` → `konto`; `daten/produkte.csv` → `markt`; `daten/video-kpis.csv` → `konto`.
@@ -89,6 +92,10 @@ K## Kommentar-Antworten · F## Foto-Karussells · A## Produkte (Artikel in `date
 - KI-Stimme in der Cloud: Setup-Skript `tools/cloud-setup.sh` installiert Piper + Stimme nach `/opt/tt-stimmen`.
 - Lokal: Python 3.10+, ffmpeg mit libass, Pillow. Optional `pip install piper-tts` für die KI-Stimme.
 - Große Mediendateien nie committen (siehe `.gitignore`).
+- Git: Routine-Änderungen (Skripte, Pläne, Berichte, Daten, Skills, Doku) direkt auf `master` committen und
+  pushen – vom Nutzer am 30.10.2026 erlaubt. Größere Umbauten an den Werkzeugen vorher kurz ankündigen.
+- Geplante Aufgaben (Routinen): vorerst keine – Nutzer hat am 30.10.2026 abgelehnt.
+- `.claude/settings.json` erlaubt Routinebefehle ohne Rückfrage (Pipeline, ffmpeg, git ohne push, Dropbox lesen).
 
 ## Befehle
 
