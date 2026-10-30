@@ -62,11 +62,15 @@ K## Kommentar-Antworten · F## Foto-Karussells · A## Produkte (Artikel in `date
 - Shop-Affiliate: Follower-Schwelle laut Quellen 1.000–5.000 (im Konto prüfen), Provision meist 10–20 %,
   berechnet auf Umsatz abzüglich Erstattungen, Gutschrift nach dem Rückgabefenster.
 - Unklar, ob Videos mit Produktlink CRP-Geld bringen → CRP- und Shop-Videos werden getrennt geplant.
+- Österreich: TikTok Shop dort seit 15.06.2026; CRP laut Recherche nicht verfügbar. Das Land des TikTok-
+  Kontos (Wohnsitz) entscheidet, welche Programme gelten – beim Nutzer klären, bevor Pläne angepasst werden.
 
 ## Umgebung
 
-- Cloud-Session: huggingface.co (Download der KI-Stimme) ist von der Netzwerk-Richtlinie blockiert, Dropbox-
-  Download-Hosts eventuell auch → Host in den Netzwerkeinstellungen der Umgebung freigeben lassen.
+- Cloud-Netzwerk: Für Dropbox-Downloads (Clips) und die KI-Stimme braucht die Umgebung Netzwerkzugriff
+  „Custom“ mit `*.dropboxusercontent.com`, `content.dropboxapi.com`, `huggingface.co`, `*.huggingface.co`,
+  `*.hf.co` plus Standardliste der Paketmanager. Fehlt das, enden Downloads mit 403 → Nutzer bitten, nicht umgehen.
+- KI-Stimme in der Cloud: Setup-Skript `tools/cloud-setup.sh` installiert Piper + Stimme nach `/opt/tt-stimmen`.
 - Lokal: Python 3.10+, ffmpeg mit libass, Pillow. Optional `pip install piper-tts` für die KI-Stimme.
 - Große Mediendateien nie committen (siehe `.gitignore`).
 

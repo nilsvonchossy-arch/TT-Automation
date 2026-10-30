@@ -771,10 +771,12 @@ def aufnahme_teilen(aufnahme: Path, spec: dict, ziel: Path) -> None:
 
 
 def tts_erzeugen(spec: dict, ziel: Path) -> None:
-    modell = next((p for p in (Path(os.environ.get("TT_PIPER_STIMME", "")),
-                               STIMMEN / f"{STIMME_STANDARD}.onnx") if p.is_file()), None)
+    kandidaten = (Path(os.environ.get("TT_PIPER_STIMME", "")), STIMMEN / f"{STIMME_STANDARD}.onnx",
+                  Path("/opt/tt-stimmen") / f"{STIMME_STANDARD}.onnx")
+    modell = next((p for p in kandidaten if p.is_file()), None)
     if modell is None:
-        fehler("Keine KI-Stimme gefunden. Einmalig: pip install piper-tts && python3 -m piper.download_voices "
+        fehler("Keine KI-Stimme gefunden. Cloud: tools/cloud-setup.sh als Setup-Skript der Umgebung eintragen. "
+               "Lokal einmalig: pip install piper-tts && python3 -m piper.download_voices "
                f"--download-dir tools/ttvideo/stimmen {STIMME_STANDARD}")
     try:
         from piper import PiperVoice

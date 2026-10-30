@@ -26,8 +26,9 @@ python3 tools/ttvideo/tt.py stimme <ID> --tts            # KI-Stimme (Piper), nu
 ```
 
 Ausgabe prüfen: Zeilen mit „ungewöhnlich“ → Pause vergessen oder Abschnitt ausgelassen. Dann den Nutzer
-fragen oder neu aufnehmen lassen. Die KI-Stimme braucht `tools/ttvideo/stimmen/de_DE-thorsten-high.onnx`
-(Download von huggingface.co) und verpflichtet zum KI-Label beim Posten.
+fragen oder neu aufnehmen lassen. Die KI-Stimme braucht das Stimmmodell (Cloud: Setup-Skript
+`tools/cloud-setup.sh` → `/opt/tt-stimmen`; lokal: `tools/ttvideo/stimmen/`) und verpflichtet zum KI-Label
+beim Posten.
 
 ## 3. Rendern und prüfen
 
