@@ -15,6 +15,7 @@ Werkzeugen, mit denen Claude Skripte, Produktbewertung, Schnitt, Posting-Pakete 
 | [05_Monetarisierung-und-Rechnung.md](05_Monetarisierung-und-Rechnung.md) | Wie das Geld fließt + Basisrechnung bis 1.000 €/Tag |
 | [06_Turbo-Plan.md](06_Turbo-Plan.md) | **Engpass-Analyse, schnellster Weg zum Ziel, Arbeitsteilung, KPI-Gates** |
 | [07_Infrastruktur.md](07_Infrastruktur.md) | **Einrichtung: Claude Code, Skills & Befehle, Deutschland/Österreich, Sicherheit** |
+| [08_Werkzeuge-und-Erweiterungen.md](08_Werkzeuge-und-Erweiterungen.md) | Was zusätzlich hilft (TikTok-Studio-Planer, faster-whisper, Kalender, Export, Connectoren) – und was nicht |
 
 ## Produktion
 

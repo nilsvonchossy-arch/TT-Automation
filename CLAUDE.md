@@ -30,7 +30,7 @@ Alles auf Deutsch – Dateien und Antworten. Infrastruktur und Befehle: `07_Infr
 
 | Pfad | Inhalt |
 |---|---|
-| `01_…` bis `07_….md` | Strategie: Nische, Hooks, Skripte, 30-Tage-Plan, Monetarisierung, Turbo-Plan, Infrastruktur |
+| `01_…` bis `08_….md` | Strategie: Nische, Hooks, Skripte, 30-Tage-Plan, Monetarisierung, Turbo-Plan, Infrastruktur, Werkzeuge |
 | `content/<ID>/video.json` | Skript als Spezifikation (Abschnitte mit `bild`, `voiceover`, `text`) |
 | `content/<ID>/rohmaterial/`, `audio/`, `export/` | Clips + Aufnahme, geteilte Stimme, Ergebnisse (nicht im Repo) |
 | `content/F##/karussell.json` | Foto-Karussells für den Shop |
@@ -71,7 +71,8 @@ K## Kommentar-Antworten · F## Foto-Karussells · A## Produkte (Artikel in `date
 - Keine erfundenen Testergebnisse, Rabatte oder Verknappung. Platzhalter `[…]` bleiben, bis der Nutzer echte
   Werte liefert; `render` verweigert Videos mit Platzhaltern.
 - KI-Stimme → beim Posten als KI-generiert kennzeichnen. Eigene Stimme wird bevorzugt.
-- Claude postet, kommentiert oder automatisiert nie etwas im TikTok-Konto.
+- Claude postet, kommentiert oder automatisiert nie etwas im TikTok-Konto – auch nicht über Connectoren oder
+  Drittanbieter (deren Veröffentlichen-Werkzeuge bleiben aus). Vorplanen in TikTok Studio macht nur der Nutzer.
 - Look: gelbe Handschuhe, gelbe Text-Boxen (#FFD400), Schrift Inter ExtraBold, Schlusssatz „Sauber getestet.“
 
 ## Fakten (Stand 10/2026 – vor wichtigen Entscheidungen neu prüfen)

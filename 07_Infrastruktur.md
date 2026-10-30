@@ -137,7 +137,8 @@ bewusst ohne `git push` und ohne Schreib- oder Löschrechte in Dropbox:
 | `/tt-live` | „Bereite mein LIVE am Freitag vor“ | Ablaufplan, Sprechzettel |
 
 **Neue Skills:** erst bei echtem Bedarf. Absehbarer Kandidat: `tt-seller` für ein eigenes Produkt im TikTok Shop
-(ab Phase 5 im Turbo-Plan). Hooks oder Plugins brauchst du nicht.
+(ab Phase 5 im Turbo-Plan). Hooks oder Plugins brauchst du nicht – Recherche dazu:
+[08_Werkzeuge-und-Erweiterungen.md](08_Werkzeuge-und-Erweiterungen.md).
 
 ### Dein Wochenablauf mit Befehlen
 
