@@ -91,7 +91,10 @@ K## Kommentar-Antworten · F## Foto-Karussells · A## Produkte (Artikel in `date
   `*.hf.co` plus Standardliste der Paketmanager. Fehlt das, enden Downloads mit 403 → Nutzer bitten, nicht umgehen.
 - KI-Stimme in der Cloud: Setup-Skript `tools/cloud-setup.sh` installiert Piper + Stimme nach `/opt/tt-stimmen`.
   In die Umgebung gehört der Inhalt des Skripts (jede Zeile mit `|| true`), nie nur der Pfad – ein fehlerhaftes
-  Setup-Skript verhindert den Start neuer Sessions. Netzwerk-Freigabe seit 30.10.2026 aktiv (getestet).
+  Setup-Skript verhindert den Start neuer Sessions. Netzwerk-Freigabe seit 30.10.2026 aktiv: KI-Stimme und
+  Dropbox-Download (über `download_link` + `curl`, Prüfsumme stimmte) erfolgreich getestet.
+- Marke: Profilbilder in `marke/` (`profilbild_haken.png` empfohlen, `profilbild_text.png`), Name „Sauber
+  getestet“, Bio „Putz-Hacks, die wirklich funktionieren 🧽 Ehrlich getestet · Vorher/Nachher“ (74 Zeichen).
 - Lokal: Python 3.10+, ffmpeg mit libass, Pillow. Optional `pip install piper-tts` für die KI-Stimme.
 - Große Mediendateien nie committen (siehe `.gitignore`).
 - Git: Routine-Änderungen (Skripte, Pläne, Berichte, Daten, Skills, Doku) direkt auf `master` committen und
