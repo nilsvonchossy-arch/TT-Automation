@@ -1,0 +1,149 @@
+{
+  "id": "S01",
+  "titel": "Kalk am Wasserhahn ohne Schrubben",
+  "motor": "CRP",
+  "hook": 1,
+  "suchbegriff": "Kalk entfernen Wasserhahn",
+  "ort": "Bad",
+  "min_dauer": 65.0,
+  "material": [
+    "verkalkter Hahn (Makro)",
+    "Zitronensäure-Pulver",
+    "Messbecher",
+    "Gefrierbeutel",
+    "Gummiband",
+    "Tuch + Zange",
+    "alte Zahnbürste",
+    "Mikrofasertuch",
+    "Nachher im Gegenlicht"
+  ],
+  "produkt": null,
+  "link": null,
+  "posten": null,
+  "caption": "Kalk am Wasserhahn entfernen ohne Schrubben 💧 Zitronensäure + Gefrierbeutel, fertig. Speichern für den nächsten Putztag!",
+  "hashtags": [
+    "#kalkentfernen",
+    "#putzhacks",
+    "#haushaltstipps",
+    "#cleantok",
+    "#putzen",
+    "#sauber"
+  ],
+  "hinweise": [
+    "Bei vergoldeten oder matt-schwarzen Armaturen erst an einer unauffälligen Stelle testen."
+  ],
+  "segmente": [
+    {
+      "nr": 1,
+      "zeit_plan": [
+        0,
+        3
+      ],
+      "bild": "Beutel um den Hahn gebunden, Flüssigkeit perlt",
+      "voiceover": "Dieser Trick löst Kalk vom Wasserhahn – ganz ohne Schrubben.",
+      "text": "KALK WEG – OHNE SCHRUBBEN",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": true
+    },
+    {
+      "nr": 2,
+      "zeit_plan": [
+        3,
+        10
+      ],
+      "bild": "Makro: weiße Krusten, Strahl spritzt schief",
+      "voiceover": "Wenn dein Wasserhahn so aussieht und der Strahl in alle Richtungen spritzt, sitzt der Kalk nicht nur außen, sondern vor allem im Strahlregler.",
+      "text": "Problem: Strahlregler",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 3,
+      "zeit_plan": [
+        10,
+        22
+      ],
+      "bild": "Pulver in den Messbecher, Wasser dazu",
+      "voiceover": "Du brauchst nur Zitronensäure aus der Drogerie. Zwei Esslöffel auf einen halben Liter Wasser – und ganz wichtig: kalt oder höchstens lauwarm. Mit heißem Wasser bildet Zitronensäure einen neuen, schwer löslichen Belag.",
+      "text": "2 EL auf 500 ml · KALTES Wasser",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 4,
+      "zeit_plan": [
+        22,
+        32
+      ],
+      "bild": "Beutel über den Hahn, Gummiband",
+      "voiceover": "Die Lösung kommt in einen Gefrierbeutel. Den stülpst du über den Hahn und fixierst ihn mit einem Gummiband. Jetzt einfach 30 Minuten warten.",
+      "text": "30 Min. einwirken",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 5,
+      "zeit_plan": [
+        32,
+        45
+      ],
+      "bild": "Tuch um den Strahlregler, Zange dreht ab",
+      "voiceover": "In der Zwischenzeit schraubst du vorne den Strahlregler ab. Leg ein Tuch drum, dann zerkratzt die Zange das Chrom nicht. Der kommt in den Rest der Lösung.",
+      "text": "Tuch + Zange = kein Kratzer",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 6,
+      "zeit_plan": [
+        45,
+        58
+      ],
+      "bild": "Zahnbürste, Kalk bröselt ab, Wasser spült",
+      "voiceover": "Nach einer halben Stunde ist der Kalk weich. Mit einer alten Zahnbürste einmal drüber, dann gründlich mit klarem Wasser abspülen – Säure sollte nicht ewig auf der Armatur bleiben.",
+      "text": "Gründlich abspülen",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 7,
+      "zeit_plan": [
+        58,
+        68
+      ],
+      "bild": "Trockenpolieren, Glanz im Gegenlicht, gerader Strahl",
+      "voiceover": "Und jetzt der eigentliche Trick: trocken polieren. Ein trockener Hahn verkalkt viel langsamer als einer, auf dem Wassertropfen eintrocknen.",
+      "text": "Der Trick: trocken polieren ✨",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 8,
+      "zeit_plan": [
+        68,
+        77
+      ],
+      "bild": "Nachher, Handschuh-Daumen hoch",
+      "voiceover": "Wichtig: nicht auf Naturstein verwenden und nie mit chlorhaltigen Reinigern mischen. Folg mir für Teil 2: Kalk auf der Duschwand. Sauber getestet.",
+      "text": "Teil 2: Duschwand → Folgen",
+      "originalton": 0.35,
+      "ausrichtung": "ende",
+      "tempo": 1.0,
+      "zoom": false
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "id": "S02",
+  "titel": "Schwarze Punkte an der Silikonfuge",
+  "motor": "CRP",
+  "hook": 3,
+  "suchbegriff": "Schimmel Silikonfuge entfernen",
+  "ort": "Bad",
+  "min_dauer": 65.0,
+  "material": [
+    "Makro der Fuge",
+    "Handschuhe",
+    "FFP2-Maske",
+    "offenes Fenster",
+    "70-%-Alkohol in Sprühflasche",
+    "Einwegtücher",
+    "Cutter + Silikonpistole",
+    "Abzieher",
+    "Nachher-Fuge"
+  ],
+  "produkt": null,
+  "link": null,
+  "posten": null,
+  "caption": "Schimmel an der Silikonfuge: putzen oder neu verfugen? So erkennst du den Unterschied 🛁",
+  "hashtags": [
+    "#schimmel",
+    "#silikonfuge",
+    "#badputzen",
+    "#putzhacks",
+    "#haushaltstipps",
+    "#cleantok"
+  ],
+  "hinweise": [],
+  "segmente": [
+    {
+      "nr": 1,
+      "zeit_plan": [
+        0,
+        3
+      ],
+      "bild": "Makro: schwarze Punkte",
+      "voiceover": "Schwarze Punkte an der Silikonfuge? Das ist kein Dreck – das ist Schimmel.",
+      "text": "DAS IST KEIN DRECK",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": true
+    },
+    {
+      "nr": 2,
+      "zeit_plan": [
+        3,
+        12
+      ],
+      "bild": "Finger zeigt auf die Punkte, Zoom",
+      "voiceover": "Und der sitzt oft nicht nur auf der Fuge, sondern wächst ins Silikon hinein. Deshalb kommt er nach dem Putzen immer wieder.",
+      "text": "Er wächst INS Silikon",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 3,
+      "zeit_plan": [
+        12,
+        20
+      ],
+      "bild": "Handschuhe, Maske, Fenster auf",
+      "voiceover": "Bevor du loslegst: Handschuhe an, Fenster auf, und bei größeren Stellen eine FFP2-Maske. Schimmelsporen willst du nicht einatmen.",
+      "text": "Erst schützen",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 4,
+      "zeit_plan": [
+        20,
+        35
+      ],
+      "bild": "Alkohol sprühen, warten, mit Einwegtuch wischen",
+      "voiceover": "Für kleine Stellen empfehlen Fachleute 70- bis 80-prozentigen Alkohol aus Apotheke oder Drogerie. Auftragen, ein paar Minuten einwirken lassen, mit einem Einwegtuch abwischen. Essig ist für Schimmel übrigens keine gute Idee.",
+      "text": "70–80 % Alkohol · kein Essig",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 5,
+      "zeit_plan": [
+        35,
+        48
+      ],
+      "bild": "Punkte bleiben schwarz, Cutter schneidet Silikon raus",
+      "voiceover": "Bleiben die Punkte schwarz, sitzt der Schimmel im Silikon. Dann hilft nur: altes Silikon rausschneiden, Fuge reinigen, gut trocknen lassen und neu verfugen. Kostet rund zehn Euro und eine Stunde.",
+      "text": "Bleibt schwarz? Neu verfugen",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 6,
+      "zeit_plan": [
+        48,
+        64
+      ],
+      "bild": "Abzieher nach dem Duschen, Fenster weit auf, Lüfter",
+      "voiceover": "Damit er nicht wiederkommt, entscheiden drei Gewohnheiten. Erstens: Nach dem Duschen Fliesen und Fugen abziehen. Zweitens: fünf bis zehn Minuten stoßlüften – Fenster ganz auf, nicht kippen. Drittens: Bad ohne Fenster? Dann den Lüfter mindestens eine halbe Stunde nachlaufen lassen.",
+      "text": "1 Abziehen · 2 Stoßlüften · 3 Lüfter",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 7,
+      "zeit_plan": [
+        64,
+        80
+      ],
+      "bild": "Nachher: weiße Fuge, Handschuh-Daumen",
+      "voiceover": "Und ganz wichtig: Ist die Stelle größer als ein halber Quadratmeter oder kommt der Schimmel aus der Wand, sag deinem Vermieter Bescheid oder hol einen Fachbetrieb. Folg mir für die Winter-Routine gegen nasse Fenster. Sauber getestet.",
+      "text": "Größer als 0,5 m²? Fachbetrieb",
+      "originalton": 0.35,
+      "ausrichtung": "ende",
+      "tempo": 1.0,
+      "zoom": false
+    }
+  ]
+}

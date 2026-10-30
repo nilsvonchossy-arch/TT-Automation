@@ -1,0 +1,122 @@
+{
+  "id": "T05",
+  "titel": "Hotel-Methode: Bad in 15 Minuten",
+  "motor": "CRP",
+  "hook": 14,
+  "suchbegriff": "Bad putzen 15 Minuten",
+  "ort": "Bad",
+  "min_dauer": 65.0,
+  "material": [
+    "Putzkorb mit allen Mitteln",
+    "Badreiniger",
+    "Tücher (rot fürs WC)",
+    "Timer",
+    "Handtücher zum Falten",
+    "Wischmopp"
+  ],
+  "produkt": null,
+  "link": null,
+  "posten": null,
+  "caption": "Die Hotel-Methode: Bad putzen in 15 Minuten ✨ 3 Regeln, die dein Bad sofort sauberer aussehen lassen.",
+  "hashtags": [
+    "#badputzen",
+    "#putzroutine",
+    "#putzhacks",
+    "#haushaltstipps",
+    "#cleantok",
+    "#ordnung"
+  ],
+  "hinweise": [
+    "Die 15 Minuten nur nennen, wenn du es wirklich so geschafft hast – sonst Zeit anpassen."
+  ],
+  "segmente": [
+    {
+      "nr": 1,
+      "zeit_plan": null,
+      "bild": "Handtuch wird gefaltet, Bad glänzt im Hintergrund",
+      "voiceover": "Die Hotel-Methode: So glänzt dein Bad in 15 Minuten.",
+      "text": "BAD IN 15 MINUTEN WIE IM HOTEL",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": true
+    },
+    {
+      "nr": 2,
+      "zeit_plan": null,
+      "bild": "Putzkorb mit allen Mitteln wird ins Bad gestellt",
+      "voiceover": "Hotelbäder sehen nicht nur sauber aus, weil sie oft geputzt werden, sondern weil immer in derselben Reihenfolge geputzt wird. Und alles, was du brauchst, steht in einem Korb.",
+      "text": "1 Korb · feste Reihenfolge",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 3,
+      "zeit_plan": null,
+      "bild": "Timer startet bei 15:00, Sprühen auf Waschbecken, Dusche, Toilette",
+      "voiceover": "Timer auf 15 Minuten. Erst alles einsprühen: Waschbecken, Dusche, Toilette. Während das wirkt, räumst du die Ablagen frei.",
+      "text": "Timer: 15:00",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 4,
+      "zeit_plan": null,
+      "bild": "Ablagen werden leer geräumt, nur drei Dinge kommen zurück",
+      "voiceover": "Hotel-Regel Nummer eins: freie Flächen. Auf dem Waschbecken stehen maximal drei Dinge. Alles andere kommt in den Schrank – freie Flächen wirken sofort sauberer.",
+      "text": "Max. 3 Dinge auf Ablagen",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 5,
+      "zeit_plan": null,
+      "bild": "Waschbecken, Dusche, Toilette nacheinander abwischen",
+      "voiceover": "Dann wischen: Waschbecken, Dusche, Toilette – in dieser Reihenfolge, vom Saubersten zum Schmutzigsten. Und für die Toilette ein eigenes Tuch.",
+      "text": "Sauber → schmutzig",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 6,
+      "zeit_plan": null,
+      "bild": "Armatur und Spiegel trocken polieren, Glanz im Gegenlicht",
+      "voiceover": "Hotel-Regel Nummer zwei, der eigentliche Trick: Chrom und Spiegel trocken polieren. Glanz ist das, was dein Auge als sauber abspeichert.",
+      "text": "Der Trick: Chrom polieren ✨",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 7,
+      "zeit_plan": null,
+      "bild": "Handtücher gleich gefaltet aufhängen, Boden wischen",
+      "voiceover": "Regel drei: Handtücher alle gleich falten und aufhängen. Zum Schluss den Boden einmal durchwischen. Timer stoppen.",
+      "text": "Gleich falten · Boden",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 8,
+      "zeit_plan": null,
+      "bild": "Fertiges Bad, Timer im Bild",
+      "voiceover": "Fertig – in einer Viertelstunde. Mach das einmal pro Woche, und dein Bad sieht nie wieder richtig dreckig aus. Sauber getestet.",
+      "text": "15 Min. · 1× pro Woche",
+      "originalton": 0.35,
+      "ausrichtung": "ende",
+      "tempo": 1.0,
+      "zoom": false
+    }
+  ]
+}

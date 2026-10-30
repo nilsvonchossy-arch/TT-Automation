@@ -1,0 +1,117 @@
+{
+  "id": "S04",
+  "titel": "3 Putzfehler, die deine Wohnung dreckiger machen",
+  "motor": "CRP",
+  "hook": 8,
+  "suchbegriff": "Putzfehler richtig putzen",
+  "ort": "Wohnung",
+  "min_dauer": 65.0,
+  "material": [
+    "Mopp + graues Wasser",
+    "zwei Eimer",
+    "Staub fällt vom Regal auf den Boden",
+    "Sprühflasche",
+    "Timer",
+    "Mikrofasertücher",
+    "Weichspüler mit rotem X"
+  ],
+  "produkt": null,
+  "link": null,
+  "posten": null,
+  "caption": "3 Putzfehler, die fast jeder macht – Nummer 3 kostet dich die halbe Wirkung 🧽",
+  "hashtags": [
+    "#putzfehler",
+    "#putzhacks",
+    "#richtigputzen",
+    "#haushaltstipps",
+    "#cleantok",
+    "#putzen"
+  ],
+  "hinweise": [],
+  "segmente": [
+    {
+      "nr": 1,
+      "zeit_plan": [
+        0,
+        5
+      ],
+      "bild": "Mopp taucht in graues Wasser",
+      "voiceover": "3 Putzfehler, die deine Wohnung dreckiger machen. Nummer drei macht fast jeder.",
+      "text": "3 PUTZFEHLER",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": true
+    },
+    {
+      "nr": 2,
+      "zeit_plan": [
+        5,
+        23
+      ],
+      "bild": "Graues Wasser wird über den Boden verteilt, dann zwei Eimer",
+      "voiceover": "Fehler eins: Du wischst mit demselben Wasser durch die ganze Wohnung. Nach dem zweiten Raum verteilst du nur noch Dreck. Besser: Wasser wechseln, sobald es grau ist – oder mit zwei Eimern arbeiten, einer zum Auswaschen, einer mit sauberem Wischwasser.",
+      "text": "Fehler 1: ein Eimer für alles",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 3,
+      "zeit_plan": [
+        23,
+        40
+      ],
+      "bild": "Erst gewischter Boden, dann fällt Staub vom Regal drauf",
+      "voiceover": "Fehler zwei: Du putzt von unten nach oben. Erst Boden, dann Regale – und der Staub landet wieder auf dem sauberen Boden. Die Regel lautet immer: von oben nach unten und von trocken nach nass. Erst Staub wischen, dann saugen, dann feucht wischen.",
+      "text": "Fehler 2: oben → unten · trocken → nass",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 4,
+      "zeit_plan": [
+        40,
+        57
+      ],
+      "bild": "Sprühen und sofort wischen, dann Timer 5 Min.",
+      "voiceover": "Fehler drei: Du sprühst den Reiniger auf und wischst sofort wieder weg. Damit verschenkst du fast die ganze Wirkung. Reiniger brauchen Einwirkzeit, meistens ein paar Minuten, steht auf der Flasche. Also: sprühen, anderen Bereich putzen, zurückkommen, wegwischen.",
+      "text": "Fehler 3: keine Einwirkzeit",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 5,
+      "zeit_plan": [
+        57,
+        67
+      ],
+      "bild": "Mikrofasertücher in die Maschine, Weichspüler mit X",
+      "voiceover": "Bonus: Mikrofasertücher nie mit Weichspüler waschen. Der verklebt die Fasern, und das Tuch nimmt keinen Schmutz mehr auf.",
+      "text": "Bonus: kein Weichspüler",
+      "originalton": 0.35,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 6,
+      "zeit_plan": [
+        67,
+        75
+      ],
+      "bild": "Sauberer Raum, Handschuh-Daumen",
+      "voiceover": "Welchen Fehler hast du bis heute gemacht? Schreib es in die Kommentare. Sauber getestet.",
+      "text": "Welcher war's bei dir? 👇",
+      "originalton": 0.35,
+      "ausrichtung": "ende",
+      "tempo": 1.0,
+      "zoom": false
+    }
+  ]
+}

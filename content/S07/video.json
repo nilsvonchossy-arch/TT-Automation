@@ -1,0 +1,108 @@
+{
+  "id": "S07",
+  "titel": "Der 9-Euro-Bürstenaufsatz für den Akkuschrauber",
+  "motor": "SHOP",
+  "hook": 19,
+  "suchbegriff": null,
+  "ort": "Bad",
+  "min_dauer": null,
+  "material": [],
+  "produkt": "Bürstenaufsatz-Set für Akkuschrauber (3–4 Bürsten)",
+  "link": null,
+  "posten": null,
+  "caption": "Werbung | Akkuschrauber-Bürste im Test 🧽⚡ Fugen in 10 Sekunden – aber Vorsicht bei Hochglanz!",
+  "hashtags": [
+    "#tiktokshop",
+    "#putzhacks",
+    "#fugenreinigen",
+    "#haushaltstipps",
+    "#putzgadget"
+  ],
+  "hinweise": [],
+  "segmente": [
+    {
+      "nr": 1,
+      "zeit_plan": [
+        0,
+        2
+      ],
+      "bild": "Bürste klickt in den Akkuschrauber, dreht",
+      "voiceover": "Dieses 9-Euro-Teil macht aus deinem Akkuschrauber eine Putzmaschine.",
+      "text": "9 € → PUTZMASCHINE",
+      "originalton": 0.25,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": true
+    },
+    {
+      "nr": 2,
+      "zeit_plan": [
+        2,
+        8
+      ],
+      "bild": "Hand schrubbt mühsam eine Fuge",
+      "voiceover": "Fugen von Hand schrubben? Zehn Minuten, und das Ergebnis ist … naja.",
+      "text": "Von Hand: 10 Min. 😩",
+      "originalton": 0.25,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 3,
+      "zeit_plan": [
+        8,
+        20
+      ],
+      "bild": "Aufsatz auf der Duschfuge, Schmutz löst sich, sauberer Streifen",
+      "voiceover": "Hier das Gleiche mit dem Bürstenaufsatz. Etwas Reiniger drauf, kurz drüber – und das ist nach zehn Sekunden.",
+      "text": "Mit Aufsatz: 10 Sek. ⏱️",
+      "originalton": 0.25,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 4,
+      "zeit_plan": [
+        20,
+        28
+      ],
+      "bild": "Duschtasse, Grillrost, Felge",
+      "voiceover": "Im Set sind drei Formen: flach für Flächen, rund für Ecken, spitz für Fugen. Funktioniert auch auf der Duschtasse, dem Grillrost und den Felgen.",
+      "text": "3 Formen · überall",
+      "originalton": 0.25,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 5,
+      "zeit_plan": [
+        28,
+        34
+      ],
+      "bild": "Hochglanzfläche, Warnsymbol",
+      "voiceover": "Ehrlich gesagt: Für Hochglanz und Acryl nimm die weiche Bürste und eine niedrige Stufe, sonst gibt es Kratzer.",
+      "text": "⚠️ Hochglanz: weiche Bürste",
+      "originalton": 0.25,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 6,
+      "zeit_plan": [
+        34,
+        40
+      ],
+      "bild": "Produkt im Bild, Finger zeigt nach unten",
+      "voiceover": "Ich habe dir das Set unten in den orangenen Warenkorb gepackt. Sauber getestet.",
+      "text": "Link im Warenkorb 🛒",
+      "originalton": 0.25,
+      "ausrichtung": "ende",
+      "tempo": 1.0,
+      "zoom": false
+    }
+  ]
+}

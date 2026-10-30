@@ -1,0 +1,108 @@
+{
+  "id": "S08",
+  "titel": "Akku-Fenstersauger gegen Kondenswasser",
+  "motor": "SHOP",
+  "hook": 24,
+  "suchbegriff": null,
+  "ort": "Fenster",
+  "min_dauer": null,
+  "material": [],
+  "produkt": "Akku-Fenstersauger",
+  "link": null,
+  "posten": null,
+  "caption": "Werbung | Nasse Fenster jeden Morgen? Mein ehrlicher Test mit dem Akku-Fenstersauger 🪟",
+  "hashtags": [
+    "#tiktokshop",
+    "#kondenswasser",
+    "#fensterputzen",
+    "#haushaltstipps",
+    "#winter"
+  ],
+  "hinweise": [],
+  "segmente": [
+    {
+      "nr": 1,
+      "zeit_plan": [
+        0,
+        2
+      ],
+      "bild": "Sauger zieht Wasser ab, Tank füllt sich",
+      "voiceover": "Kondenswasser am Fenster? Das hier zieht es in 30 Sekunden ab.",
+      "text": "30 SEK. STATT NASSES HANDTUCH",
+      "originalton": 0.25,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": true
+    },
+    {
+      "nr": 2,
+      "zeit_plan": [
+        2,
+        8
+      ],
+      "bild": "Tropfendes Fenster, klitschnasses Handtuch",
+      "voiceover": "Jeden Morgen dasselbe: Fenster nass, Handtuch nass, und in der Dichtung wird es langsam schwarz.",
+      "text": "Jeden Morgen … 😩",
+      "originalton": 0.25,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 3,
+      "zeit_plan": [
+        8,
+        20
+      ],
+      "bild": "Sauger in Bahnen von oben nach unten, Tank",
+      "voiceover": "Mit dem Akku-Fenstersauger ziehst du in Bahnen von oben nach unten. Das Wasser landet im Tank, nicht auf dem Fensterbrett. Drei Fenster – und schau mal, wie viel Wasser das ist.",
+      "text": "Wasser im Tank, nicht im Rahmen",
+      "originalton": 0.25,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 4,
+      "zeit_plan": [
+        20,
+        28
+      ],
+      "bild": "Spiegel, Duschwand, Fliesen",
+      "voiceover": "Funktioniert auch an Spiegel, Duschwand und Fliesen. Der Akku hält bei mir [eigener Testwert] Tage Morgenroutine.",
+      "text": "Auch: Spiegel · Dusche · Fliesen",
+      "originalton": 0.25,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 5,
+      "zeit_plan": [
+        28,
+        33
+      ],
+      "bild": "Fenster wird geöffnet",
+      "voiceover": "Ehrlich: Lüften musst du trotzdem. Aber das Wasser ist in Sekunden weg statt im Handtuch.",
+      "text": "Lüften bleibt Pflicht",
+      "originalton": 0.25,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 6,
+      "zeit_plan": [
+        33,
+        38
+      ],
+      "bild": "Gerät im Bild, Finger nach unten",
+      "voiceover": "Der Link ist unten im Warenkorb. Sauber getestet.",
+      "text": "Link im Warenkorb 🛒",
+      "originalton": 0.25,
+      "ausrichtung": "ende",
+      "tempo": 1.0,
+      "zoom": false
+    }
+  ]
+}

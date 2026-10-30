@@ -1,0 +1,108 @@
+{
+  "id": "S09",
+  "titel": "Virale Putzpaste ehrlich getestet (inklusive Flop)",
+  "motor": "SHOP",
+  "hook": 20,
+  "suchbegriff": null,
+  "ort": "Küche",
+  "min_dauer": null,
+  "material": [],
+  "produkt": "Putzpaste / Putzstein",
+  "link": null,
+  "posten": null,
+  "caption": "Werbung | Die virale Putzpaste im ehrlichen Test – 2× top, 1× Flop 🧽",
+  "hashtags": [
+    "#tiktokshop",
+    "#putzpaste",
+    "#ehrlichertest",
+    "#putzhacks",
+    "#haushaltstipps"
+  ],
+  "hinweise": [],
+  "segmente": [
+    {
+      "nr": 1,
+      "zeit_plan": [
+        0,
+        2
+      ],
+      "bild": "Dose öffnen, drei dreckige Oberflächen",
+      "voiceover": "Ich habe die virale Putzpaste getestet – ehrlich, inklusive Flop.",
+      "text": "EHRLICHER TEST · 3 FLÄCHEN",
+      "originalton": 0.25,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": true
+    },
+    {
+      "nr": 2,
+      "zeit_plan": [
+        2,
+        12
+      ],
+      "bild": "Verbrannter Topfboden, Schwamm kreist",
+      "voiceover": "Test eins: verbrannter Topfboden. Feuchter Schwamm, etwas Paste, kreisen … okay, das ist wirklich beeindruckend.",
+      "text": "Test 1: Topfboden ✅",
+      "originalton": 0.25,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 3,
+      "zeit_plan": [
+        12,
+        20
+      ],
+      "bild": "Edelstahlspüle mit Kalkflecken, glänzt",
+      "voiceover": "Test zwei: Edelstahlspüle mit Kalkflecken. Glänzt – aber danach gut ausspülen.",
+      "text": "Test 2: Edelstahl ✅",
+      "originalton": 0.25,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 4,
+      "zeit_plan": [
+        20,
+        29
+      ],
+      "bild": "Hochglanzfront, feine Kratzer im Gegenlicht",
+      "voiceover": "Test drei, und hier kommt der Flop: Hochglanzfront. Die Paste schmirgelt leicht, das gibt feine Kratzer. Also nicht auf Hochglanz, Acryl oder beschichteten Pfannen.",
+      "text": "Test 3: Hochglanz ❌",
+      "originalton": 0.25,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 5,
+      "zeit_plan": [
+        29,
+        36
+      ],
+      "bild": "Alle drei Flächen nebeneinander",
+      "voiceover": "Fazit: Für Töpfe, Spülen, Fliesen und Gartenmöbel top, für empfindliche Flächen nein. [Nur wenn es stimmt: Ich kaufe sie nach.]",
+      "text": "Fazit: robust ja, empfindlich nein",
+      "originalton": 0.25,
+      "ausrichtung": "start",
+      "tempo": 1.0,
+      "zoom": false
+    },
+    {
+      "nr": 6,
+      "zeit_plan": [
+        36,
+        40
+      ],
+      "bild": "Dose im Bild, Finger nach unten",
+      "voiceover": "Ich habe sie dir unten verlinkt. Sauber getestet.",
+      "text": "Link im Warenkorb 🛒",
+      "originalton": 0.25,
+      "ausrichtung": "ende",
+      "tempo": 1.0,
+      "zoom": false
+    }
+  ]
+}
