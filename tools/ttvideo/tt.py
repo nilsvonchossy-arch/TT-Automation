@@ -57,6 +57,7 @@ GELB_BOX = "&H0000D4FF"        # #FFD400 im ASS-Format &HAABBGGRR
 GELB_TEXT = "&H00D4FF&"
 WEISS_TEXT = "&HFFFFFF&"
 STIMME_STANDARD = "de_DE-thorsten-high"
+MOTOR_NAMEN = {"CRP": "Creator Rewards (CRP)", "SHOP": "TikTok Shop", "REICHWEITE": "Reichweite (ohne Produktlink)"}
 
 
 # ---------------------------------------------------------------- Hilfsfunktionen
@@ -127,6 +128,11 @@ def video_ordner(roh: str) -> Path:
     if not (ordner / "video.json").exists():
         fehler(f"{ordner / 'video.json'} nicht gefunden")
     return ordner
+
+
+def kurz(pfad: Path) -> Path:
+    """Pfad für Ausgaben: relativ zum Repo, falls möglich."""
+    return pfad.relative_to(REPO) if pfad.is_relative_to(REPO) else pfad
 
 
 def lade(ordner: Path) -> dict:
@@ -329,9 +335,14 @@ def zeitplan(spec: dict, ordner: Path, mit_stimme: bool) -> list[Abschnitt]:
 
 def clips_zuordnen(spec: dict, ordner: Path) -> dict[int, list[Path]]:
     """Clips je Abschnitt: explizit (segment.clip), per Nummer im Dateinamen oder nach Aufnahmezeit."""
+    def videos(roh: Path) -> list[Path]:
+        return sorted(p for p in roh.iterdir() if p.is_file() and p.suffix.lower() in VIDEO_ENDUNGEN) \
+            if roh.is_dir() else []
     roh = ordner / "rohmaterial"
-    dateien = sorted(p for p in roh.iterdir() if p.is_file() and p.suffix.lower() in VIDEO_ENDUNGEN) \
-        if roh.is_dir() else []
+    dateien = videos(roh)
+    if not dateien and spec.get("rohmaterial_von"):   # Variante (z. B. T01-AT) nutzt die Clips des Originals
+        roh = CONTENT / spec["rohmaterial_von"] / "rohmaterial"
+        dateien = videos(roh)
     zuordnung: dict[int, list[Path]] = {s["nr"]: [] for s in spec["segmente"]}
     benutzt: set[Path] = set()
     for seg in spec["segmente"]:
@@ -615,9 +626,13 @@ def posting_paket(spec: dict, video: Path, laenge: float, stimme_quelle: str) ->
         check += ["**Produkt verlinken** (orangener Warenkorb) – Produkt: " + str(spec.get("produkt") or spec.get("link") or "laut Skript"),
                   "**Kommerzielle Inhalte offenlegen** einschalten",
                   "Caption beginnt mit „Werbung“"]
-    else:
+    elif spec["motor"] == "CRP":
         check += ["**Kein Produktlink** (CRP-Video)",
                   f"Länge über 60 Sek. bestätigt ({laenge:.0f} Sek.)"]
+    else:
+        check.append("**Kein Produktlink** (Reichweiten-Video)")
+    if spec.get("konto"):
+        check.insert(0, f"Konto: **{spec['konto']}**")
     if stimme_quelle == "tts":
         check.append("**KI-generierte Inhalte kennzeichnen** (KI-Stimme verwendet)")
     check += ["Ersten Kommentar selbst setzen und anpinnen (Vorschlag unten)",
@@ -625,7 +640,7 @@ def posting_paket(spec: dict, video: Path, laenge: float, stimme_quelle: str) ->
     frage = "Welches Produkt soll ich als Nächstes ehrlich testen?" if shop else \
         "Was soll ich als Nächstes putzen? Schreib es mir 👇"
     teile = [f"# Posting-Paket {spec['id']} – {spec['titel']}", "",
-             f"**Motor:** {'TikTok Shop' if shop else 'Creator Rewards (CRP)'}"
+             f"**Motor:** {MOTOR_NAMEN.get(spec['motor'], spec['motor'])}"
              + (f" · **Geplant:** {spec['posten']}" if spec.get("posten") else ""), "",
              "## Checkliste", "", *[f"- [ ] {c}" for c in check], "",
              "## Caption", "", "```", f"{caption}\n\n{hashtags}".strip(), "```", "",
@@ -720,7 +735,7 @@ def pruefe_export(spec: dict, ziel: Path, laenge: float) -> None:
     if not any(s["codec_type"] == "audio" for s in info["streams"]):
         meldungen.append("keine Tonspur")
     status = "OK" if not meldungen else "PRÜFEN: " + "; ".join(meldungen)
-    print(f"  → {ziel.relative_to(REPO) if ziel.is_relative_to(REPO) else ziel} · {laenge:.1f} Sek. · {status}")
+    print(f"  → {kurz(ziel)} · {laenge:.1f} Sek. · {status}")
 
 
 # ---------------------------------------------------------------- Stimme
@@ -892,6 +907,9 @@ def pruefe_spec(spec: dict) -> tuple[list[str], list[str]]:
                              f"{minimum:.0f} Sek. verlängert. Besser: 1–2 Sätze ergänzen.")
         if "werbung" in caption.lower():
             warnungen.append("CRP-Video mit „Werbung“ in der Caption – CRP-Videos ohne Produktlink planen")
+    elif spec["motor"] == "REICHWEITE":
+        if "werbung" in caption.lower():
+            warnungen.append("Reichweiten-Video mit „Werbung“ in der Caption – ohne Produktlink planen")
     else:
         if not caption.lower().startswith(("werbung", "anzeige")):
             fehlerliste.append("Shop-Video: Caption muss mit „Werbung“ beginnen")
@@ -942,8 +960,11 @@ def drehliste_md(spec: dict, ordner: Path) -> str:
     plan = zeitplan(spec, ordner, stimme_vorhanden(spec, ordner))
     gesamt = plan[-1].start + plan[-1].dauer
     zeilen = [f"## {spec['id']} – {spec['titel']}", "",
-              f"**Ort:** {spec.get('ort', '?')} · **Motor:** {'Shop' if spec['motor'] == 'SHOP' else 'CRP'} · "
-              f"**Länge:** ca. {gesamt:.0f} Sek. · **Upload nach:** `rohmaterial/{spec['id']}/`", ""]
+              f"**Ort:** {spec.get('ort', '?')} · **Motor:** {MOTOR_NAMEN.get(spec['motor'], spec['motor'])} · "
+              f"**Länge:** ca. {gesamt:.0f} Sek. · " + (
+                  f"**Clips:** aus `rohmaterial/{spec['rohmaterial_von']}/` · **Nur Aufnahme nach:** "
+                  f"`rohmaterial/{spec['id']}/`" if spec.get("rohmaterial_von")
+                  else f"**Upload nach:** `rohmaterial/{spec['id']}/`"), ""]
     if spec.get("material"):
         zeilen += ["**Material:** " + ", ".join(spec["material"]), ""]
     if spec.get("produkt"):
@@ -1045,7 +1066,7 @@ def cmd_drehliste(args) -> None:
         print(f"  → {args.ausgabe}")
     else:
         for vid in args.ids:
-            print(f"  → {(video_ordner(vid) / 'drehliste.md').relative_to(REPO)}")
+            print(f"  → {kurz(video_ordner(vid) / 'drehliste.md')}")
 
 
 def cmd_stimme(args) -> None:
@@ -1105,7 +1126,7 @@ def cmd_karussell(args) -> None:
         f"- [ ] Sound aus der kommerziellen Musikbibliothek wählen\n\n## Caption\n\n```\n{caption}\n```\n",
         encoding="utf-8")
     hinweis = f" · Platzhalter für fehlende Fotos: {', '.join(fehlend)}" if fehlend else ""
-    print(f"  → {len(spec['folien'])} Folien in {export.relative_to(REPO) if export.is_relative_to(REPO) else export}"
+    print(f"  → {len(spec['folien'])} Folien in {kurz(export)}"
           f"{hinweis}")
 
 

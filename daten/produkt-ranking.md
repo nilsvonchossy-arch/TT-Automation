@@ -1,4 +1,4 @@
-# Produkt-Ranking (29.10.2026)
+# Produkt-Ranking (30.10.2026)
 
 Annahmen: Klickrate 1,5 %, Kaufrate 5 %, Retouren 10 %. Erzeugt mit `python3 tools/produkte.py` aus `daten/produkte.csv`.
 

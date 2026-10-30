@@ -9,8 +9,9 @@ Antworte auf Deutsch. Du postest nie selbst – du lieferst alles fertig, der Nu
 
 ## Heute posten
 
-1. Slots für heute aus `content/plan-woche-<KW>.md` bzw. `04_30-Tage-Posting-Plan.md` lesen
-   (A 12:30 · B 18:00 · C 20:30; nach 14 Tagen an die Follower-Aktivität anpassen).
+1. Slots für heute aus `content/plan-woche-<KW>-<KONTO>.md` (ein Plan pro Konto) bzw.
+   `04_30-Tage-Posting-Plan.md` lesen (A 12:30 · B 18:00 · C 20:30; nach 14 Tagen an die Follower-Aktivität
+   anpassen). Bei zwei Konten pro Video das Konto nennen – der Nutzer muss in der App das richtige öffnen.
 2. Fehlt ein Posting-Paket: `python3 tools/ttvideo/tt.py render <ID>` (Skill **tt-video**).
 3. Dem Nutzer pro Video schicken: Video, Cover, `export/<ID>_posting.md`.
 

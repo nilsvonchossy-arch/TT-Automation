@@ -10,14 +10,15 @@ Antworte auf Deutsch.
 ## 1. Daten eintragen → `daten/video-kpis.csv`
 
 Je Video eine Zeile, Stand ca. 7 Tage nach dem Posten (Spalten siehe Kopf von `tools/analyse.py`).
-Aus Screenshots selbst auslesen; fehlende Werte erfragen, nie erfinden. `hook` = Nummer aus
-`02_30-Hooks.md` (steht in `content/<ID>/video.json`), `typ` = CRP oder SHOP.
+Aus Screenshots selbst auslesen; fehlende Werte erfragen, nie erfinden. `konto` = DE oder AT, `hook` = Nummer
+aus `02_30-Hooks.md` (steht in `content/<ID>/video.json`), `typ` = CRP, SHOP oder REICHWEITE.
 
 ## 2. Bericht erstellen
 
 ```
 python3 tools/analyse.py            # letzte 7 Tage → daten/berichte/wochenbericht-<datum>.md
 python3 tools/analyse.py --tage 14
+python3 tools/analyse.py --konto AT # ein Bericht pro Konto, wenn zwei Konten laufen
 ```
 
 ## 3. Entscheidungen (dem Nutzer kurz zusammenfassen)

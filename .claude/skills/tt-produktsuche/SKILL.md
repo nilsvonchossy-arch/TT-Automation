@@ -17,8 +17,10 @@ bewertest, recherchierst und schreibst.
      `daten/produkte.csv`, Saison (siehe `tt-woche`), WebSearch „TikTok Shop Deutschland <Kategorie>“.
    - Optional, falls der Nutzer Zugang hat: Kalodata oder FastMoss (kostenpflichtig, Filter Deutschland).
 2. **Eintragen** in `daten/produkte.csv` (Spalten siehe Kopf von `tools/produkte.py`). Neue Artikel-ID
-   `A##`. `demo_3s` (1–5) selbst einschätzen: Sieht man die Wirkung in 3 Sekunden?
-3. **Bewerten:** `python3 tools/produkte.py` → `daten/produkt-ranking.md`.
+   `A##`. `markt` = DE, AT oder DE+AT – je nachdem, in welchem Marktplatz (welchem Konto) das Produkt verfügbar
+   ist. `demo_3s` (1–5) selbst einschätzen: Sieht man die Wirkung in 3 Sekunden?
+3. **Bewerten:** `python3 tools/produkte.py` → `daten/produkt-ranking.md`; pro Markt
+   `python3 tools/produkte.py --markt AT` → `daten/produkt-ranking-at.md`.
    Pflicht: Bewertung ≥ 4,5 · Provision ≥ 12 % · Preis 10–40 € · Demo ≥ 3/5.
 4. **Entscheiden:** Top 3 → Samples anfragen. Getestet und gut → Status „Aktiv“, dann Skill **tt-skript**
    (Shop-Video P## + Foto-Karussell F##). Fällt im Test durch → Status „Raus“, Grund in `notizen`.

@@ -6,9 +6,10 @@ einen Bericht nach daten/berichte/wochenbericht-<datum>.md.
 
   python3 tools/analyse.py                  # alle Daten, Fokus letzte 7 Tage
   python3 tools/analyse.py --tage 14
+  python3 tools/analyse.py --konto AT       # nur ein Konto
 
 Spalten der CSV:
-  datum (JJJJ-MM-TT), video_id, typ (CRP/SHOP), hook, laenge_s, views, avg_watch_s, vollstaendig_prozent,
+  datum (JJJJ-MM-TT), konto (DE/AT), video_id, typ (CRP/SHOP), hook, laenge_s, views, avg_watch_s, vollstaendig_prozent,
   bindung_3s_prozent, likes, kommentare, shares, saves, neue_follower, produktklicks, bestellungen,
   provision_eur, crp_eur
 """
@@ -103,11 +104,14 @@ def main() -> None:
     ap.add_argument("--tage", type=int, default=7, help="Zeitraum für Tageswerte und Hochrechnung")
     ap.add_argument("--datei", type=Path, default=CSV_DATEI)
     ap.add_argument("--ausgabe", type=Path, help="Bericht-Datei (Standard: daten/berichte/wochenbericht-<datum>.md)")
+    ap.add_argument("--konto", help="nur dieses Konto auswerten (z. B. DE oder AT)")
     args = ap.parse_args()
     with args.datei.open(encoding="utf-8") as f:
         zeilen = [z for z in csv.DictReader(f) if z.get("video_id")]
+    if args.konto:
+        zeilen = [z for z in zeilen if (z.get("konto") or "").strip().upper() == args.konto.upper()]
     if not zeilen:
-        print("Noch keine Daten in", args.datei)
+        print("Noch keine Daten in", args.datei, f"(Konto {args.konto})" if args.konto else "")
         return
     typen = hook_typen()
     for z in zeilen:
@@ -121,7 +125,7 @@ def main() -> None:
     views_tag = sum(z["_k"]["views"] for z in zeitraum) / tage
     euro_tag = sum(z["_k"]["euro"] for z in zeitraum) / tage
     wert_1000 = euro_tag / views_tag * 1000 if views_tag else 0.0
-    bericht = [f"# Wochenbericht bis {letzte:%d.%m.%Y}", "",
+    bericht = [f"# Wochenbericht{' ' + args.konto.upper() if args.konto else ''} bis {letzte:%d.%m.%Y}", "",
                f"Zeitraum: {tage} Tage ({len(zeitraum)} Videos). Gesamtdaten: {len(zeilen)} Videos. "
                "Views = Stand ca. 7 Tage nach dem Posten.", "",
                "## Stand zum Ziel", "",
@@ -180,7 +184,8 @@ def main() -> None:
         bericht.append(f"| {z['video_id']} | {z.get('typ', '')} | {tausender(k['views'])} | {k['bindung_3s']:.0f} % | "
                        f"{k['watch_ratio'] * 100:.0f} % | {dez(k['interaktion_1000'])} | {dez(k['follower_1000'])} | "
                        f"{dez(k['klickrate'], 2)} % | {euro(k['euro'])} |")
-    ziel = args.ausgabe or BERICHTE / f"wochenbericht-{letzte:%Y-%m-%d}.md"
+    name = f"wochenbericht-{args.konto.lower() + '-' if args.konto else ''}{letzte:%Y-%m-%d}.md"
+    ziel = args.ausgabe or BERICHTE / name
     ziel.parent.mkdir(parents=True, exist_ok=True)
     ziel.write_text("\n".join(bericht) + "\n", encoding="utf-8")
     print(f"{len(zeitraum)} Videos ausgewertet · {euro(euro_tag)}/Tag · {tausender(views_tag)} Views/Tag → {ziel}")

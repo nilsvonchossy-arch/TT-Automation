@@ -25,7 +25,10 @@ Ziel: Der Nutzer filmt, spricht ein und postet. Alles andere erledigst du. Antwo
   Foto-Karussells (Shop) sobald der Shop freigeschaltet ist.
 - Saison beachten: Nov–Feb Schimmel/Kondenswasser/Heizung, Dez Weihnachtsputz & Black Week, Jan Ausmisten &
   Ordnung, März–April Frühjahrsputz, Mai Balkon/Grill.
-- Plan als `content/plan-woche-<KW>.md` speichern: Tabelle Datum | Slot | ID | Titel | Motor | Status.
+- Pro Konto ein Plan: `content/plan-woche-<KW>-DE.md` bzw. `-AT.md` (welche Konten aktiv sind: `CLAUDE.md`,
+  Abschnitt Konten). Tabelle Datum | Slot | ID | Titel | Motor | Status.
+- Zwei Konten: aus einem Dreh zwei Videos – Original plus Variante `<ID>-AT`/`-DE` (Skill **tt-skript**). Das
+  Konto mit CRP bekommt das Original, die Variante erscheint frühestens einen Tag später.
 
 ## 2. Inhalte vorbereiten
 

@@ -1,7 +1,8 @@
 # Mediendateien gehören nicht ins Repo
 content/*/rohmaterial/
 content/*/audio/
-content/*/export/
+content/*/export/*
+!content/*/export/*_posting.md
 tools/ttvideo/stimmen/
 
 __pycache__/

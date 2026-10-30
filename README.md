@@ -14,6 +14,7 @@ Werkzeugen, mit denen Claude Skripte, Produktbewertung, Schnitt, Posting-Pakete 
 | [04_30-Tage-Posting-Plan.md](04_30-Tage-Posting-Plan.md) | 02.11.–01.12.2026, 85 Posts, Meilensteine, Wenn-dann-Regeln |
 | [05_Monetarisierung-und-Rechnung.md](05_Monetarisierung-und-Rechnung.md) | Wie das Geld fließt + Basisrechnung bis 1.000 €/Tag |
 | [06_Turbo-Plan.md](06_Turbo-Plan.md) | **Engpass-Analyse, schnellster Weg zum Ziel, Arbeitsteilung, KPI-Gates** |
+| [07_Infrastruktur.md](07_Infrastruktur.md) | **Einrichtung: Claude Code, Skills & Befehle, Deutschland/Österreich, Sicherheit** |
 
 ## Produktion
 
@@ -25,12 +26,13 @@ Werkzeugen, mit denen Claude Skripte, Produktbewertung, Schnitt, Posting-Pakete 
 | `tools/ttvideo/tt.py` | Schnitt-Pipeline: Clips + Aufnahme → fertiges 9:16-Video mit Overlays, Untertiteln, Cover, Posting-Paket |
 | `tools/produkte.py` + `daten/produkte.csv` | Produktbewertung mit „€ pro 1.000 Views“ |
 | `tools/analyse.py` + `daten/video-kpis.csv` | Wochenbericht: Gewinner, Diagnose, Hochrechnung |
-| `.claude/skills/` | 7 Skills: `tt-woche`, `tt-skript`, `tt-produktsuche`, `tt-video`, `tt-posting`, `tt-analyse`, `tt-live` |
+| `.claude/skills/` | 8 Skills: `tt-setup`, `tt-woche`, `tt-skript`, `tt-produktsuche`, `tt-video`, `tt-posting`, `tt-analyse`, `tt-live` |
 | [CLAUDE.md](CLAUDE.md) | Projektwissen und Regeln für jede Claude-Session |
 
 ## So geht es los
 
-1. Persönliches TikTok-Konto anlegen (kein Business-Konto).
+1. Einrichtung nach [07_Infrastruktur.md](07_Infrastruktur.md) (Netzwerk-Freigaben, Konten) und persönliches
+   TikTok-Konto anlegen (kein Business-Konto).
 2. Woche 1 nach [content/drehliste-woche-1.md](content/drehliste-woche-1.md) drehen und einsprechen.
 3. Clips + `voiceover.m4a` in den Dropbox-Ordner `TT-Automation/rohmaterial/<ID>/` laden.
 4. Im Chat mit Claude: **„Schneide S01 bis S06“** – fertige Videos und Posting-Pakete kommen aufs Handy.

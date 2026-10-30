@@ -6,11 +6,13 @@ prüft die Pflichtkriterien aus 01_Nischen-Analyse.md und schreibt ein Ranking n
 daten/produkt-ranking.md.
 
   python3 tools/produkte.py
+  python3 tools/produkte.py --markt AT                                   # nur Produkte für den AT-Shop
   python3 tools/produkte.py --klickrate 1.5 --kaufrate 5 --retouren 10   # Annahmen in Prozent
 
 Spalten der CSV (leer lassen, was du noch nicht weißt):
-  id, name, kategorie, link, preis_eur, provision_prozent, bewertung, verkauft, sample (ja/nein),
-  lieferzeit_tage, demo_3s (1–5: wie gut sieht man die Wirkung in 3 Sek.?), passt_zu, status, notizen
+  id, name, kategorie, markt (DE, AT oder DE+AT), link, preis_eur, provision_prozent, bewertung, verkauft,
+  sample (ja/nein), lieferzeit_tage, demo_3s (1–5: wie gut sieht man die Wirkung in 3 Sek.?), passt_zu,
+  status, notizen
 """
 from __future__ import annotations
 
@@ -80,14 +82,22 @@ def main() -> None:
     ap.add_argument("--kaufrate", type=float, default=5.0, help="Käufe pro Klick in %% (Standard 5)")
     ap.add_argument("--retouren", type=float, default=10.0, help="Retouren/Stornos in %% (Standard 10)")
     ap.add_argument("--datei", type=Path, default=CSV_DATEI, help="Produkt-CSV")
-    ap.add_argument("--ausgabe", type=Path, default=RANKING, help="Ranking-Datei (Markdown)")
+    ap.add_argument("--ausgabe", type=Path, help="Ranking-Datei (Standard: daten/produkt-ranking[-<markt>].md)")
+    ap.add_argument("--markt", help="nur Produkte für diesen Shop-Markt (DE oder AT)")
     args = ap.parse_args()
     with args.datei.open(encoding="utf-8") as f:
-        produkte = [bewerten(z, args.klickrate, args.kaufrate, args.retouren) for z in csv.DictReader(f)]
+        zeilen_csv = list(csv.DictReader(f))
+    if args.markt:
+        zeilen_csv = [z for z in zeilen_csv
+                      if not (z.get("markt") or "").strip() or args.markt.upper() in z["markt"].upper()]
+    ausgabe = args.ausgabe or (RANKING.with_name(f"produkt-ranking-{args.markt.lower()}.md") if args.markt
+                               else RANKING)
+    produkte = [bewerten(z, args.klickrate, args.kaufrate, args.retouren) for z in zeilen_csv]
     ok = sorted((p for p in produkte if p["gruppe"] == "ok"), key=lambda p: p["punkte"], reverse=True)
     raus = [p for p in produkte if p["gruppe"] == "raus"]
     offen = [p for p in produkte if p["gruppe"] == "offen"]
-    zeilen = [f"# Produkt-Ranking ({date.today():%d.%m.%Y})", "",
+    titel = f"Produkt-Ranking {args.markt.upper()}" if args.markt else "Produkt-Ranking"
+    zeilen = [f"# {titel} ({date.today():%d.%m.%Y})", "",
               f"Annahmen: Klickrate {prozent(args.klickrate)}, Kaufrate {prozent(args.kaufrate)}, "
               f"Retouren {prozent(args.retouren)}. "
               "Erzeugt mit `python3 tools/produkte.py` aus `daten/produkte.csv`.", "",
@@ -109,8 +119,8 @@ def main() -> None:
                    "| ID | Produkt | Suchbegriff / Notiz | Passt zu | Fehlt |", "|---|---|---|---|---|"]
         zeilen += [f"| {p['id']} | {p['name']} | {p.get('notizen', '')} | {p.get('passt_zu', '')} | "
                    f"{p['grund'].removeprefix('fehlt: ')} |" for p in offen]
-    args.ausgabe.write_text("\n".join(zeilen) + "\n", encoding="utf-8")
-    print(f"{len(ok)} empfohlen, {len(raus)} aussortiert, {len(offen)} offen → {args.ausgabe}")
+    ausgabe.write_text("\n".join(zeilen) + "\n", encoding="utf-8")
+    print(f"{len(ok)} empfohlen, {len(raus)} aussortiert, {len(offen)} offen → {ausgabe}")
 
 
 if __name__ == "__main__":

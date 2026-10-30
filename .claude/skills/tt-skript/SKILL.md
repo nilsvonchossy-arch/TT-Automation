@@ -13,6 +13,11 @@ z. B. `content/S01/video.json`.
 S## Original-Skripte · T## CRP-Themen · P## Shop-Videos · R## Remakes · K## Kommentar-Antworten ·
 F## Foto-Karussells (`karussell.json`). Neue Nummer = höchste vorhandene + 1.
 
+**Zweites Konto (DE/AT):** Variante als `<ID>-AT` bzw. `<ID>-DE` anlegen – Kopie des Originals mit neuem Hook
+(Abschnitt 1), anderer Reihenfolge oder neuem Einstieg, dazu `"konto": "AT"` und `"rohmaterial_von": "<ID>"`
+(gleiche Clips, eigene Sprachaufnahme). Für Konten ohne CRP: `"motor": "REICHWEITE"`, `"min_dauer": null`.
+Welche Programme ein Konto hat, steht in `CLAUDE.md` (Abschnitt Konten).
+
 ## Format (`content/<ID>/video.json`)
 
 ```json
@@ -37,6 +42,7 @@ optional `clip` (Dateiname) und `start` (Sekunde im Clip).
 ## Regeln
 
 **CRP-Video:** 7–8 Abschnitte, 170–200 gesprochene Wörter (≈ 70–80 Sek.), kein Produktlink, keine Werbung.
+**Reichweiten-Video:** wie CRP, aber Länge frei (meist 35–60 Sek.), `motor` „REICHWEITE“, kein Produktlink.
 **Shop-Video:** 5–7 Abschnitte, 80–120 Wörter (30–50 Sek.), `motor` „SHOP“, Caption beginnt mit „Werbung |“,
 `produkt` gesetzt, Produkt in Abschnitt 1 im Bild, eine ehrliche Einschränkung, CTA „orangener Warenkorb“.
 
